@@ -62,7 +62,8 @@ h2{font-size:clamp(23px,4.6vw,30px);font-weight:800}
 .workgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));margin-top:26px}
 .work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s ease,box-shadow .15s ease}
 .work:hover{border-color:#cdd8e4;box-shadow:0 10px 26px rgba(14,23,38,.06)}
-.thumb{height:104px;display:grid;place-items:center;background:linear-gradient(135deg,#0e6b5e,#1b8d7c)}
+.thumb{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#0e6b5e,#1b8d7c)}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
 .work:nth-child(2) .thumb{background:linear-gradient(135deg,#1f4f8b,#3a7bc8)}
 .work:nth-child(3) .thumb{background:linear-gradient(135deg,#7a4b1f,#b3763a)}
 .work:nth-child(4) .thumb{background:linear-gradient(135deg,#4a2f6b,#7a56a8)}
@@ -108,14 +109,14 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 
 <main id="top">
 <div class="wrap hero">
-  <div class="pill"><span class="dot"></span><span class="ar">متاح للشغل الحر — مصر</span><span class="en">Available for freelance work — Egypt</span></div>
+  <div class="pill"><span class="dot"></span><span class="ar">متاح لمشاريع جديدة — مصر</span><span class="en">Available for new projects — Egypt</span></div>
   <h1><span class="ar">إسماعيل محمد</span><span class="en">Ismael Mohamed</span></h1>
   <div class="role">
     <span class="ar">مطور ويب متكامل — PHP/MySQL · JavaScript · Flutter · ترجمة عربي ↔ إنجليزي</span>
     <span class="en">Full-Stack Web Developer — PHP/MySQL · JavaScript · Flutter · Arabic ↔ English Translation</span>
   </div>
   <p class="lead">
-    <span class="ar">ببني مواقع كاملة من الأول للآخر: الواجهة، الباك اند، قاعدة البيانات، ولوحة تحكم للإدارة. وبعمل كمان تطبيقات فلاتر، وسكربتات بايثون، وترجمة. كل اللي تحت تقدر تفتحه وتجربه بنفسك قبل ما تكلمني.</span>
+    <span class="ar">ببني مواقع كاملة من الصفر: الواجهة، الباك اند، قاعدة البيانات، ولوحة تحكم للإدارة. وكمان تطبيقات فلاتر، سكربتات بايثون، وترجمة عربي ↔ إنجليزي. كل مشروع تحت تقدر تفتحه وتجربه بنفسك قبل ما تكلمني.</span>
     <span class="en">I build complete websites end to end: front end, back end, database and an admin panel. I also build Flutter apps, write Python scripts and translate Arabic ↔ English. Everything below is live, so you can open it and try it before you contact me.</span>
   </p>
   <div class="cta">
@@ -129,8 +130,8 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 
 <section id="services">
   <div class="wrap">
-    <div class="eyebrow"><span class="ar">اللي بعمله</span><span class="en">What I do</span></div>
-    <h2><span class="ar">خدمات بتسلم شغل جاهز</span><span class="en">Services that deliver finished work</span></h2>
+    <div class="eyebrow"><span class="ar">الخدمات</span><span class="en">Services</span></div>
+    <h2><span class="ar">من الفكرة للتسليم</span><span class="en">From brief to finished delivery</span></h2>
     <div class="grid">
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
@@ -150,7 +151,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 5v14M4 19h8M14 8h6M17 8v11M14 19h6"/></svg></div>
         <h3><span class="ar">ترجمة عربي ↔ إنجليزي</span><span class="en">Arabic ↔ English translation</span></h3>
-        <p><span class="ar">ترجمة نصية ومحتوى مواقع، بمراجعة يدوية مني بعد الترجمة، مع الحفاظ على معنى النص وطريقة كتابته.</span><span class="en">Text and website content, reviewed by hand after translating, with the meaning and tone kept intact.</span></p>
+        <p><span class="ar">ترجمة نصوص ومحتوى مواقع، بمراجعة يدوية مني بعد الترجمة، مع الحفاظ على المعنى وطريقة الكتابة.</span><span class="en">Text and website content, reviewed by hand after translating, with the meaning and tone kept intact.</span></p>
       </div>
     </div>
   </div>
@@ -160,12 +161,12 @@ footer a:hover{color:var(--ink);text-decoration:underline}
     <div class="eyebrow"><span class="ar">الأعمال</span><span class="en">The work</span></div>
     <h2><span class="ar">أعمال تقدر تفتحها دلوقتي</span><span class="en">Work you can open right now</span></h2>
     <p class="sub">
-      <span class="ar">الأربعة دول نماذج بنيتها بنفسي من الصفر، مش شغل عملاء. عشان كده مفيش أسماء شركات حقيقية ولا آراء مكتوبة على حد. افتح أي واحد منهم وشوفه على موبايلك.</span>
+      <span class="ar">الأربعة دول نماذج بنيتها بنفسي من الصفر، مش شغل عملاء، فمفيش فيها أسماء شركات حقيقية ولا شهادات مكتوبة على حد. افتح أي واحد منهم وشوفه على موبايلك.</span>
       <span class="en">These four are samples I built from scratch, not client work. That is why there are no real company names and no testimonials. Open any of them and look at it on your phone.</span>
     </p>
     <div class="workgrid">
       <article class="work">
-        <div class="thumb"><span>Smile Care</span></div>
+        <div class="thumb"><span>Smile Care</span><img src="assets/smile-care.webp" alt="Screenshot of the Smile Care dental clinic sample site" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
         <div class="wbody">
           <span class="tag"><span class="ar">نموذج</span><span class="en">Sample</span></span>
           <h3><span class="ar">موقع عيادة أسنان</span><span class="en">Dental clinic website</span></h3>
@@ -175,7 +176,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
         </div>
       </article>
       <article class="work">
-        <div class="thumb"><span>Dar Al Diyafa</span></div>
+        <div class="thumb"><span>Dar Al Diyafa</span><img src="assets/dar-al-diyafa.webp" alt="Screenshot of the Dar Al Diyafa restaurant digital menu sample" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
         <div class="wbody">
           <span class="tag"><span class="ar">نموذج</span><span class="en">Sample</span></span>
           <h3><span class="ar">منيو رقمي لمطعم</span><span class="en">Restaurant digital menu</span></h3>
@@ -185,7 +186,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
         </div>
       </article>
       <article class="work">
-        <div class="thumb"><span>Fatoorty</span></div>
+        <div class="thumb"><span>Fatoorty</span><img src="assets/fatoorty.webp" alt="Screenshot of the Fatoorty invoicing app landing page sample" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
         <div class="wbody">
           <span class="tag"><span class="ar">نموذج</span><span class="en">Sample</span></span>
           <h3><span class="ar">صفحة هبوط لتطبيق فواتير</span><span class="en">Landing page for an invoicing app</span></h3>
@@ -195,7 +196,7 @@ footer a:hover{color:var(--ink);text-decoration:underline}
         </div>
       </article>
       <article class="work">
-        <div class="thumb"><span>Masroofy</span></div>
+        <div class="thumb"><span>Masroofy</span><img src="assets/masroofy.webp" alt="Screenshot of the Masroofy Flutter expense tracker app" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
         <div class="wbody">
           <span class="tag"><span class="ar">تطبيق</span><span class="en">App</span></span>
           <h3><span class="ar">«مصاريفي» — تطبيق فلاتر</span><span class="en">Masroofy — Flutter app</span></h3>
