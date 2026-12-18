@@ -1,294 +1,311 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl" data-lang="ar">
+<!doctype html>
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>إسماعيل محمد — مطور ويب متكامل | Ismael Mohamed — Full-Stack Web Developer</title>
-<meta name="description" content="إسماعيل محمد، مطور ويب متكامل: مواقع بـ PHP وMySQL، تطبيقات فلاتر، سكربتات بايثون، وترجمة عربي-إنجليزي. أعمال بنماذج مباشرة. Full-stack web developer in Egypt.">
-<meta name="author" content="Ismael Mohamed">
-<meta name="theme-color" content="#0e6b5e">
+<title>اسماعيل محمد — مطوّر ويب Full-Stack</title>
+<meta name="description" content="اسماعيل محمد، مطوّر ويب Full-Stack وطالب حاسبات وذكاء اصطناعي بجامعة بنها (تخرج 2026). مواقع كاملة، تطبيقات Flutter، وترجمة عربي-إنجليزي.">
+<meta name="theme-color" content="#F6F3EC">
 <meta property="og:type" content="website">
-<meta property="og:title" content="إسماعيل محمد — مطور ويب متكامل">
-<meta property="og:description" content="مواقع بـ PHP وMySQL، تطبيقات فلاتر، وترجمة عربي-إنجليزي.">
-<meta property="og:locale" content="ar_EG">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e6b5e'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='26' font-weight='700' fill='%23fff' text-anchor='middle'%3EIM%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="اسماعيل محمد — مطوّر ويب Full-Stack">
+<meta property="og:description" content="مواقع كاملة: تصميم، كود، وتشغيل. شوف خمس نماذج مواقع ومشاريع تانية.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0e1726;--ink2:#33445c;--muted:#69788c;--line:#e3e8ef;--bg:#f7f9fb;--card:#fff;--accent:#0e6b5e;--soft:#e6f1ef;--wa:#1aa251;--radius:16px;--max:1060px}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;font-size:16px;line-height:1.75}
-html[data-lang="ar"] body{line-height:1.95}
-h1,h2,h3{line-height:1.35;margin:0}
-p{margin:0}
-a{color:inherit}
-img,svg{display:block;max-width:100%}
-.wrap{max-width:var(--max);margin-inline:auto;padding-inline:20px}
-html[data-lang="ar"] .en{display:none!important}
-html[data-lang="en"] .ar{display:none!important}
-header.site{position:sticky;top:0;z-index:20;background:rgba(247,249,251,.88);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;text-decoration:none}
-.mark{width:34px;height:34px;border-radius:10px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800;flex:none}
-.langbtn{border:1px solid var(--line);background:#fff;color:var(--ink2);font:inherit;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;min-width:96px;text-align:center}
-.langbtn:hover{border-color:#c9d3df;color:var(--ink)}
-.langbtn:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.hero{padding-block:50px 32px}
-.pill{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:#0b5a4f;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:600;margin-bottom:18px}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
-h1{font-size:clamp(29px,7vw,45px);font-weight:800}
-.role{margin-top:10px;font-size:clamp(17px,3.6vw,20px);font-weight:600;color:var(--accent)}
-.lead{margin-top:16px;max-width:60ch;color:var(--ink2);font-size:16.5px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:15.5px;padding:13px 22px;border-radius:12px;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease}
-.btn svg{width:19px;height:19px;flex:none}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(26,162,81,.22)}
-.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
-.btn:hover{transform:translateY(-1px)}
-.btn-ghost:hover{border-color:#c9d3df}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}html{scroll-behavior:auto}}
-section{padding:44px 0;scroll-margin-top:72px}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
-h2{font-size:clamp(23px,4.6vw,30px);font-weight:800}
-.sub{margin-top:10px;color:var(--muted);max-width:62ch}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(238px,1fr));margin-top:26px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-.card h3{font-size:17.5px;font-weight:800;margin-top:14px}
-.card p{margin-top:8px;color:var(--ink2);font-size:15px}
-.ico{width:40px;height:40px;border-radius:11px;background:var(--soft);color:var(--accent);display:grid;place-items:center;flex:none}
-.ico svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.workgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));margin-top:26px}
-.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s ease,box-shadow .15s ease}
-.work:hover{border-color:#cdd8e4;box-shadow:0 10px 26px rgba(14,23,38,.06)}
-.thumb{position:relative;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#0e6b5e,#1b8d7c)}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center}
-.work:nth-child(2) .thumb{background:linear-gradient(135deg,#1f4f8b,#3a7bc8)}
-.work:nth-child(3) .thumb{background:linear-gradient(135deg,#7a4b1f,#b3763a)}
-.work:nth-child(4) .thumb{background:linear-gradient(135deg,#4a2f6b,#7a56a8)}
-.thumb span{color:#fff;font-weight:800;font-size:15px;letter-spacing:.02em;opacity:.95}
-.wbody{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.tag{display:inline-block;align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#0b5a4f;background:var(--soft);border-radius:999px;padding:3px 10px}
-.wbody h3{font-size:17px;font-weight:800;margin-top:10px}
-.wbody p{margin-top:7px;color:var(--ink2);font-size:14.5px;flex:1}
-.stack{margin-top:12px;font-size:13px;color:var(--muted)}
-.wlink{margin-top:14px;display:inline-flex;align-items:center;gap:7px;color:var(--accent);font-weight:700;font-size:14.5px;text-decoration:none}
-.wlink:hover{text-decoration:underline}
-.wlink svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.how{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.steps{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:26px}
-.step{display:flex;gap:14px;align-items:flex-start}
-.num{width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center;flex:none;margin-top:2px}
-.step h3{font-size:16px;font-weight:800}
-.step p{margin-top:5px;color:var(--ink2);font-size:14.5px}
-.contact{background:var(--accent);color:#fff}
-.contact .eyebrow{color:rgba(255,255,255,.72)}
-.contact h2{color:#fff}
-.contact .sub{color:rgba(255,255,255,.85);max-width:56ch}
-.contact .cta{margin-top:26px}
-.contact .btn-wa{background:#fff;color:#0b5a4f;box-shadow:none}
-.contact .btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
-.contact .btn-ghost:hover{border-color:#fff}
-footer{padding:26px 0;color:var(--muted);font-size:13.5px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center}
-footer a{color:var(--muted);text-decoration:none}
-footer a:hover{color:var(--ink);text-decoration:underline}
-@media (min-width:720px){.hero{padding-block:68px 40px}section{padding-block:56px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Rubik:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="site">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Ismael Mohamed">
-      <span class="mark">IM</span>
-      <span class="ar">إسماعيل محمد</span><span class="en">Ismael Mohamed</span>
+<a class="skip" href="#work" data-ar="تخطَّ إلى الأعمال" data-en="Skip to work"></a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__txt" data-ar="اسماعيل محمد" data-en="Ismael Mohamed"></span>
     </a>
-    <button class="langbtn" id="langBtn" type="button" aria-label="Switch language">English</button>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work" data-ar="الأعمال" data-en="Work"></a>
+      <a href="#projects" data-ar="مشاريع" data-en="Projects"></a>
+      <a href="#about" data-ar="عني" data-en="About"></a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact"></a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
   </div>
 </header>
 
 <main id="top">
-<div class="wrap hero">
-  <div class="pill"><span class="dot"></span><span class="ar">متاح لمشاريع جديدة — مصر</span><span class="en">Available for new projects — Egypt</span></div>
-  <h1><span class="ar">إسماعيل محمد</span><span class="en">Ismael Mohamed</span></h1>
-  <div class="role">
-    <span class="ar">مطور ويب متكامل — PHP/MySQL · JavaScript · Flutter · ترجمة عربي ↔ إنجليزي</span>
-    <span class="en">Full-Stack Web Developer — PHP/MySQL · JavaScript · Flutter · Arabic ↔ English Translation</span>
-  </div>
-  <p class="lead">
-    <span class="ar">ببني مواقع كاملة من الصفر: الواجهة، الباك اند، قاعدة البيانات، ولوحة تحكم للإدارة. وكمان تطبيقات فلاتر، سكربتات بايثون، وترجمة عربي ↔ إنجليزي. كل مشروع تحت تقدر تفتحه وتجربه بنفسك قبل ما تكلمني.</span>
-    <span class="en">I build complete websites end to end: front end, back end, database and an admin panel. I also build Flutter apps, write Python scripts and translate Arabic ↔ English. Everything below is live, so you can open it and try it before you contact me.</span>
-  </p>
-  <div class="cta">
-    <a class="btn btn-wa" href="https://wa.me/201040685877?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-5.6-4.7c-.5-.9-.6-1.6-.4-2.2.2-.5.6-.9.9-1.1.2-.2.5-.2.7-.2h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.4.6c-.1.2-.2.3 0 .6.5.8 1.1 1.4 1.9 1.8.3.1.4.1.6-.1l.6-.7c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.5.3.1.3 0 .8-.2 1.1Z"/></svg>
-      <span class="ar">كلمني على واتساب</span><span class="en">Message me on WhatsApp</span>
-    </a>
-    <a class="btn btn-ghost" href="#work"><span class="ar">شوف الأعمال</span><span class="en">See the work</span></a>
-  </div>
-</div>
 
-<section id="services">
-  <div class="wrap">
-    <div class="eyebrow"><span class="ar">الخدمات</span><span class="en">Services</span></div>
-    <h2><span class="ar">من الفكرة للتسليم</span><span class="en">From brief to finished delivery</span></h2>
-    <div class="grid">
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
-        <h3><span class="ar">مواقع ويب كاملة</span><span class="en">Full websites</span></h3>
-        <p><span class="ar">موقع من الصفحة الأولى للآخيرة: HTML وCSS وJavaScript، وباك اند بـ PHP وMySQL، وقاعدة بيانات ولوحة تحكم تدير منها المحتوى.</span><span class="en">A site from the first page to the last: HTML, CSS and JavaScript, a PHP/MySQL back end, a database and an admin panel you can manage content from.</span></p>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-ar="متاح لمشاريع جديدة" data-en="Open for new projects"></span></p>
+      <h1 class="hero__h" data-ar="بعمل مواقع <em>كاملة</em>: من التصميم لآخر سطر كود." data-en="I build <em>complete</em> websites: from the design to the last line of code."></h1>
+      <p class="hero__p" data-ar="مطوّر ويب Full-Stack: HTML وCSS وJavaScript، وباك اند بـPHP وMySQL، وتطبيقات بـFlutter. طالب في كلية الحاسبات والذكاء الاصطناعي بجامعة بنها، متخرج 2026. بترجم كمان بين العربي والإنجليزي، وعندي خلفية في أمن المعلومات." data-en="Full-stack web developer: HTML, CSS and JavaScript, back ends in PHP and MySQL, and apps in Flutter. Studying computers and AI at Benha University, graduating in 2026. I also translate between Arabic and English, with a background in information security."></p>
+      <div class="hero__cta">
+        <a class="btn btn--ink" href="#work" data-ar="شوف الأعمال" data-en="See the work"></a>
+        <a class="btn btn--line" href="assets/Ismail-Mohamed-CV.pdf" download data-ar="تحميل الـCV (PDF)" data-en="Download CV (PDF)"></a>
       </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18.5h2"/></svg></div>
-        <h3><span class="ar">تطبيقات فلاتر</span><span class="en">Flutter apps</span></h3>
-        <p><span class="ar">تطبيق أندرويد وiOS من كود واحد، بواجهة عربية من اليمين للشمال، وشغل من غير نت مع تخزين محلي للبيانات.</span><span class="en">One Flutter codebase for Android and iOS, Arabic right-to-left interface, and offline use with local storage.</span></p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 9l-3 3 3 3M16 9l3 3-3 3M13.5 6l-3 12"/></svg></div>
-        <h3><span class="ar">سكربتات بايثون وأدوات</span><span class="en">Python scripts and tools</span></h3>
-        <p><span class="ar">سكربتات بتشتغل لوحدها في المهام المتكررة: تنظيم ملفات، تحويل بيانات، تقارير، وتنظيف ملفات إكسل.</span><span class="en">Small programs that do repetitive work: file cleanup, data conversion, reports and Excel tidy-ups.</span></p>
-      </div>
-      <div class="card">
-        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 5v14M4 19h8M14 8h6M17 8v11M14 19h6"/></svg></div>
-        <h3><span class="ar">ترجمة عربي ↔ إنجليزي</span><span class="en">Arabic ↔ English translation</span></h3>
-        <p><span class="ar">ترجمة نصوص ومحتوى مواقع، بمراجعة يدوية مني بعد الترجمة، مع الحفاظ على المعنى وطريقة الكتابة.</span><span class="en">Text and website content, reviewed by hand after translating, with the meaning and tone kept intact.</span></p>
-      </div>
+      <ul class="hero__meta">
+        <li data-ar="جامعة بنها · تخرج 2026" data-en="Benha University · 2026"></li>
+        <li data-ar="Full-Stack Web" data-en="Full-stack web"></li>
+        <li data-ar="Flutter" data-en="Flutter"></li>
+        <li data-ar="ترجمة عربي ↔ إنجليزي" data-en="Arabic ↔ English"></li>
+      </ul>
     </div>
-  </div>
-</section>
-<section id="work">
-  <div class="wrap">
-    <div class="eyebrow"><span class="ar">الأعمال</span><span class="en">The work</span></div>
-    <h2><span class="ar">أعمال تقدر تفتحها دلوقتي</span><span class="en">Work you can open right now</span></h2>
-    <p class="sub">
-      <span class="ar">الأربعة دول نماذج بنيتها بنفسي من الصفر، مش شغل عملاء، فمفيش فيها أسماء شركات حقيقية ولا شهادات مكتوبة على حد. افتح أي واحد منهم وشوفه على موبايلك.</span>
-      <span class="en">These four are samples I built from scratch, not client work. That is why there are no real company names and no testimonials. Open any of them and look at it on your phone.</span>
-    </p>
-    <div class="workgrid">
-      <article class="work">
-        <div class="thumb"><span>Smile Care</span><img src="assets/smile-care.webp" alt="Screenshot of the Smile Care dental clinic sample site" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <div class="wbody">
-          <span class="tag"><span class="ar">نموذج</span><span class="en">Sample</span></span>
-          <h3><span class="ar">موقع عيادة أسنان</span><span class="en">Dental clinic website</span></h3>
-          <p><span class="ar">صفحة كاملة لعيادة: الخدمات، مواعيد العمل، آراء مرضى كتجربة تصميم، وزرار حجز موعد. عربي RTL وبيتظبط على الموبايل.</span><span class="en">A full clinic page: services, opening hours, a reviews block as a design demo, and an appointment button. Arabic RTL, built to fit a phone screen.</span></p>
-          <div class="stack">HTML · CSS · JavaScript</div>
-          <a class="wlink" href="https://smilecare-dental-sample.surge.sh" target="_blank" rel="noopener"><span class="ar">افتح النموذج</span><span class="en">Open the sample</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="work">
-        <div class="thumb"><span>Dar Al Diyafa</span><img src="assets/dar-al-diyafa.webp" alt="Screenshot of the Dar Al Diyafa restaurant digital menu sample" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <div class="wbody">
-          <span class="tag"><span class="ar">نموذج</span><span class="en">Sample</span></span>
-          <h3><span class="ar">منيو رقمي لمطعم</span><span class="en">Restaurant digital menu</span></h3>
-          <p><span class="ar">منيو إلكتروني مقسّم أقسام، بأسماء الأطباق والأسعار، يفتح من كود QR على تليفون الزبون بدل المنيو الورق.</span><span class="en">A digital menu split into sections with dish names and prices, opened from a QR code on the customer's phone instead of a paper menu.</span></p>
-          <div class="stack">HTML · CSS · JavaScript</div>
-          <a class="wlink" href="https://dar-al-diyafa-menu-sample.surge.sh" target="_blank" rel="noopener"><span class="ar">افتح النموذج</span><span class="en">Open the sample</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="work">
-        <div class="thumb"><span>Fatoorty</span><img src="assets/fatoorty.webp" alt="Screenshot of the Fatoorty invoicing app landing page sample" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <div class="wbody">
-          <span class="tag"><span class="ar">نموذج</span><span class="en">Sample</span></span>
-          <h3><span class="ar">صفحة هبوط لتطبيق فواتير</span><span class="en">Landing page for an invoicing app</span></h3>
-          <p><span class="ar">صفحة تعريف بتطبيق فواتير: عنوان واضح، مميزات، وزرار تجربة. ده الشكل اللي بيستخدمه أي منتج أو شركة عشان تجيب عملاء.</span><span class="en">A product page for an invoicing app: a clear headline, benefits and a trial button. The shape any product or company uses to win customers.</span></p>
-          <div class="stack">HTML · CSS · JavaScript</div>
-          <a class="wlink" href="https://fatoorty-landing-sample.surge.sh" target="_blank" rel="noopener"><span class="ar">افتح النموذج</span><span class="en">Open the sample</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-      <article class="work">
-        <div class="thumb"><span>Masroofy</span><img src="assets/masroofy.webp" alt="Screenshot of the Masroofy Flutter expense tracker app" width="800" height="500" loading="lazy" decoding="async" onerror="this.remove()"></div>
-        <div class="wbody">
-          <span class="tag"><span class="ar">تطبيق</span><span class="en">App</span></span>
-          <h3><span class="ar">«مصاريفي» — تطبيق فلاتر</span><span class="en">Masroofy — Flutter app</span></h3>
-          <p><span class="ar">تطبيق لمتابعة المصاريف الشهرية: ميزانية، أقسام، تقارير ورسوم بيانية، وضع ليلي، وشغل من غير نت. مبني بفلاتر وجاهز للتجربة.</span><span class="en">A monthly expense tracker: budget, categories, reports and charts, dark mode and offline use. Built with Flutter, ready to try.</span></p>
-          <div class="stack">Flutter · Dart · Offline storage</div>
-          <a class="wlink" href="https://somvv3a.github.io/masroofy-demo/" target="_blank" rel="noopener"><span class="ar">جرّب التطبيق</span><span class="en">Try the app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="how" id="how">
-  <div class="wrap">
-    <div class="eyebrow"><span class="ar">طريقة الشغل</span><span class="en">How we work</span></div>
-    <h2><span class="ar">من أول كلمة لحد ما الموقع يشتغل</span><span class="en">From first message to a working site</span></h2>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <div>
-          <h3><span class="ar">نتفق على المطلوب</span><span class="en">We agree on the scope</span></h3>
-          <p><span class="ar">نتكلم على واتساب وتقولي المطلوب، وبعدها تاخد وقت التسليم والسعر مكتوبين قبل ما أبدأ.</span><span class="en">We talk on WhatsApp, you tell me what you need, and you get the delivery time and the price in writing before I start.</span></p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="num">2</div>
-        <div>
-          <h3><span class="ar">تستلم الكود كامل</span><span class="en">You get the full code</span></h3>
-          <p><span class="ar">ملفات المشروع كاملة، ومعاها طريقة تشغيله خطوة بخطوة، وملف قاعدة البيانات لو المشروع فيه باك اند.</span><span class="en">All the project files, step-by-step run instructions, and the database file when there is a back end.</span></p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <div>
-          <h3><span class="ar">الاستضافة على حسابك</span><span class="en">Hosting on your side</span></h3>
-          <p><span class="ar">الموقع بيركب على استضافة أو دومين بإسمك، والملكية بتفضل لك، وتعديلات ما بعد التسليم بنتفق عليها.</span><span class="en">The site goes on a hosting account or domain in your name, it stays yours, and any changes after delivery are agreed between us.</span></p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<section class="contact" id="contact">
-  <div class="wrap">
-    <div class="eyebrow"><span class="ar">تواصل</span><span class="en">Contact</span></div>
-    <h2><span class="ar">عايز موقع أو تطبيق؟ ابعتلي</span><span class="en">Need a website or an app? Get in touch</span></h2>
-    <p class="sub">
-      <span class="ar">ابعتلي رسالة على واتساب فيها المطلوب، وأنا برد عليك بتفاصيل الوقت والسعر.</span>
-      <span class="en">Send me a WhatsApp message with what you need, and I will reply with the time and the price.</span>
-    </p>
-    <div class="cta">
-      <a class="btn btn-wa" href="https://wa.me/201040685877?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D9%85%D9%88%D9%82%D8%B9%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-5.6-4.7c-.5-.9-.6-1.6-.4-2.2.2-.5.6-.9.9-1.1.2-.2.5-.2.7-.2h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.4.6c-.1.2-.2.3 0 .6.5.8 1.1 1.4 1.9 1.8.3.1.4.1.6-.1l.6-.7c.2-.2.3-.2.6-.1l1.6.8c.3.1.4.2.5.3.1.3 0 .8-.2 1.1Z"/></svg>
-        <span class="ar">واتساب: ‎+20 104 068 5877‎</span><span class="en">WhatsApp: +20 104 068 5877</span>
-      </a>
-      <a class="btn btn-ghost" href="mailto:esmaelmohamed1857@gmail.com?subject=Website%20project">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
-        <span class="ar">إيميل</span><span class="en">Email</span>
-      </a>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="phone"><img src="assets/shots/beet.webp" alt="" width="390" height="844" loading="eager"></span>
+        <span class="phone"><img src="assets/shots/dental.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/gym.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/nahla.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/bena.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/beet.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/dental.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/gym.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/nahla.webp" alt="" width="390" height="844"></span>
+        <span class="phone"><img src="assets/shots/bena.webp" alt="" width="390" height="844"></span>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="sec__head" data-reveal>
+        <span class="sec__num">01</span>
+        <h2 data-ar="مواقع كاملة" data-en="Complete websites"></h2>
+      </div>
+      <p class="sec__note" data-reveal data-ar="خمسة مواقع لخمس بيزنسات مختلفة، كل واحد بصفحاته وتفاعله. دي نماذج لبيزنسات خيالية، الأسماء والأسعار والأرقام اللي جواها أمثلة، والتصميم والكود شغل حقيقي." data-en="Five sites for five different businesses, each with its own pages and interactions. They are demos for fictional businesses; the names, prices and numbers inside are examples; the design and code are real."></p>
+
+      <div class="grid grid--demos">
+        <article class="card" data-reveal>
+          <a class="card__shot" href="https://somvv3a.github.io/beet-el-bunn/" target="_blank" rel="noopener">
+            <img src="assets/shots/beet.webp" width="390" height="844" loading="lazy" alt="بيت البن — نموذج موقع كافيه" data-alt-ar="بيت البن — نموذج موقع كافيه" data-alt-en="Beet El Bunn — café demo site">
+          </a>
+          <div class="card__body">
+            <h3>بيت البن <span class="card__en">BEET EL BUNN</span></h3>
+            <p data-ar="موقع كافيه بمنيو بفلاتر، أسعار، جاليري صور، وزر واتساب بيعرض الرسالة قبل ما تتبعت." data-en="A café site with a filterable menu, prices, a photo gallery, and a WhatsApp button that previews the message before it sends."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/beet-el-bunn/" target="_blank" rel="noopener" data-ar="زيارة الموقع ↗" data-en="Visit site ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <a class="card__shot" href="https://somvv3a.github.io/senna-dental/" target="_blank" rel="noopener">
+            <img src="assets/shots/dental.webp" width="390" height="844" loading="lazy" alt="عيادة سنّة — نموذج موقع عيادة أسنان" data-alt-ar="عيادة سنّة — نموذج موقع عيادة أسنان" data-alt-en="Senna Dental — dental clinic demo site">
+          </a>
+          <div class="card__body">
+            <h3>عيادة سنّة <span class="card__en">SENNA DENTAL</span></h3>
+            <p data-ar="خدمات العيادة وأسعارها، بروفايل الطبيب، مواعيد العمل، ونموذج حجز بيعرض ملخص قبل الإرسال." data-en="Clinic services and prices, the doctor's profile, opening hours, and a booking form that shows a summary before sending."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/senna-dental/" target="_blank" rel="noopener" data-ar="زيارة الموقع ↗" data-en="Visit site ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <a class="card__shot" href="https://somvv3a.github.io/setpoint-gym/" target="_blank" rel="noopener">
+            <img src="assets/shots/gym.webp" width="390" height="844" loading="lazy" alt="سِت بوينت — نموذج موقع جيم" data-alt-ar="سِت بوينت — نموذج موقع جيم" data-alt-en="Setpoint Training — gym demo site">
+          </a>
+          <div class="card__body">
+            <h3>سِت بوينت <span class="card__en">SETPOINT TRAINING</span></h3>
+            <p data-ar="موقع جيم بجدول الحصص الأسبوعي، خطط الاشتراك، واختيار الخطة قبل الانضمام." data-en="A gym site with a weekly class schedule, membership plans, and a plan picker before joining."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/setpoint-gym/" target="_blank" rel="noopener" data-ar="زيارة الموقع ↗" data-en="Visit site ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <a class="card__shot" href="https://somvv3a.github.io/nahla-fashion-demo/" target="_blank" rel="noopener">
+            <img src="assets/shots/nahla.webp" width="390" height="844" loading="lazy" alt="نحلة — نموذج متجر ملابس" data-alt-ar="نحلة — نموذج متجر ملابس نسائية" data-alt-en="Nahla — women's clothing store demo">
+          </a>
+          <div class="card__body">
+            <h3>نحلة <span class="card__en">NAHLA</span></h3>
+            <p data-ar="متجر ملابس نسائية بفلاتر، صفحة منتج، وسلة بتشتغل في المتصفح من غير سيرفر." data-en="A women's clothing store with filters, a product page, and a cart that runs in the browser with no server."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/nahla-fashion-demo/" target="_blank" rel="noopener" data-ar="زيارة الموقع ↗" data-en="Visit site ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-reveal>
+          <a class="card__shot" href="https://somvv3a.github.io/bena-academy-demo/" target="_blank" rel="noopener">
+            <img src="assets/shots/bena.webp" width="390" height="844" loading="lazy" alt="أكاديمية بِناء — نموذج صفحة كورس" data-alt-ar="أكاديمية بِناء — نموذج صفحة كورس" data-alt-en="Bena Academy — course landing page demo">
+          </a>
+          <div class="card__body">
+            <h3>أكاديمية بِناء <span class="card__en">BENA ACADEMY</span></h3>
+            <p data-ar="صفحة هبوط لكورس تطوير ويب: المنهج، المدرب، الأسعار، ونموذج تسجيل." data-en="A course landing page: curriculum, instructor, pricing, and an enrolment form."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/bena-academy-demo/" target="_blank" rel="noopener" data-ar="زيارة الموقع ↗" data-en="Visit site ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <a class="tile" href="https://somvv3a.github.io/my-works-demos/" target="_blank" rel="noopener" data-reveal>
+          <span class="tile__k" data-ar="كل الخمسة" data-en="All five"></span>
+          <span class="tile__t" data-ar="صفحة واحدة تجمع المواقع الخمسة، اللينك اللي يتبعت لأي حد." data-en="One page that gathers all five sites — the link to send anyone."></span>
+          <span class="tile__go" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--alt" id="projects">
+    <div class="wrap">
+      <div class="sec__head" data-reveal>
+        <span class="sec__num">02</span>
+        <h2 data-ar="مشاريع تانية" data-en="Other projects"></h2>
+      </div>
+      <p class="sec__note" data-reveal data-ar="مشاريع شخصية اتبنت كسامبلز: تطبيق موبايل، أداة أمن، دليل خدمات حكومية، ومتجر إنجليزي. مفيش عميل حقيقي ورا أي واحدة منهم." data-en="Personal projects built as samples: a mobile app, a security tool, a government-services guide, and an English store. No real client behind any of them."></p>
+
+      <div class="rows">
+        <article class="row" data-reveal>
+          <a class="row__shot" href="https://somvv3a.github.io/masroofy-demo/" target="_blank" rel="noopener">
+            <img src="assets/shots/masroofy.webp" width="390" height="844" loading="lazy" alt="مصاريفي — تطبيق Flutter" data-alt-ar="مصاريفي — تطبيق Flutter لمتابعة المصاريف" data-alt-en="Masroofy — Flutter expense tracker">
+          </a>
+          <div class="row__body">
+            <h3>مصاريفي <span class="card__en">MASROOFY</span></h3>
+            <p data-ar="تطبيق Flutter لمتابعة المصاريف: ميزانية شهرية، تصنيفات، تقارير ورسوم بيانية، وضع ليلي، وشغل من غير إنترنت." data-en="A Flutter expense tracker: monthly budget, categories, reports and charts, dark mode, and offline use."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>Flutter</li><li>Dart</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/masroofy-demo/" target="_blank" rel="noopener" data-ar="تشغيل الديمو ↗" data-en="Open the demo ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="row" data-reveal>
+          <a class="row__shot" href="https://somvv3a.github.io/bugbounty-workbench/" target="_blank" rel="noopener">
+            <img src="assets/shots/bugbounty.webp" width="390" height="844" loading="lazy" alt="Workbench — أداة بج باونتي" data-alt-ar="Workbench — أداة تنظيم شغل البج باونتي" data-alt-en="Workbench — bug bounty planning tool">
+          </a>
+          <div class="row__body">
+            <h3>Workbench <span class="card__en">BUG BOUNTY</span></h3>
+            <p data-ar="أداة بتاخد سكوب برنامج بج باونتي وتحوّله شيك ليست لكل أصل، تتبّع النتايج، وتطلع تقرير جاهز للتقديم." data-en="A tool that turns a bug bounty program's scope into a per-asset checklist, tracks findings, and produces a submission-ready report."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>JavaScript</li><li>Security</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/bugbounty-workbench/" target="_blank" rel="noopener" data-ar="تشغيل الأداة ↗" data-en="Open the tool ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="row" data-reveal>
+          <a class="row__shot" href="https://somvv3a.github.io/gov-paperwork-guide/" target="_blank" rel="noopener">
+            <img src="assets/shots/govpaper.webp" width="390" height="844" loading="lazy" alt="ورقي — دليل الأوراق الحكومية" data-alt-ar="ورقي — دليل الأوراق الحكومية" data-alt-en="Waraqi — government paperwork guide">
+          </a>
+          <div class="row__body">
+            <h3>ورقي <span class="card__en">WARAQI</span></h3>
+            <p data-ar="تطبيق بيجمع خطوات ورسوم ومكان استخراج أكتر من 30 ورقة حكومية، مع بحث وتصنيف بالخدمة." data-en="An app that gathers the steps, fees and issuing office for more than 30 government documents, with search and category filters."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>Flutter</li><li>Dart</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/gov-paperwork-guide/" target="_blank" rel="noopener" data-ar="تشغيل التطبيق ↗" data-en="Open the app ↗"></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="row" data-reveal>
+          <a class="row__shot" href="https://somvv3a.github.io/velocity-sports/" target="_blank" rel="noopener">
+            <img src="assets/shots/velocity.webp" width="390" height="844" loading="lazy" alt="Velocity Sports — متجر رياضي" data-alt-ar="Velocity Sports — نموذج متجر رياضي" data-alt-en="Velocity Sports — sports store demo">
+          </a>
+          <div class="row__body">
+            <h3>Velocity Sports <span class="card__en">STORE</span></h3>
+            <p data-ar="متجر ملابس وأحذية رياضية بواجهة إنجليزية كاملة: أقسام، صفحة منتج، وسلة." data-en="A sportswear and running-shoe store in English: categories, a product page, and a cart."></p>
+            <div class="card__foot">
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+              <a class="card__link" href="https://somvv3a.github.io/velocity-sports/" target="_blank" rel="noopener" data-ar="زيارة المتجر ↗" data-en="Visit the store ↗"></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="sec__head" data-reveal>
+        <span class="sec__num">03</span>
+        <h2 data-ar="عني" data-en="About me"></h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text" data-reveal>
+          <p data-ar="اسمي اسماعيل محمد، طالب في كلية الحاسبات والذكاء الاصطناعي بجامعة بنها ومتخرج 2026. بشتغل على الويب من الأول للآخر: واجهة بـHTML وCSS وJavaScript، وباك اند بـPHP وMySQL، وتطبيقات بـFlutter." data-en="I'm Ismael Mohamed, a computers and AI student at Benha University, graduating in 2026. I work across the web stack: interfaces in HTML, CSS and JavaScript, back ends in PHP and MySQL, and apps in Flutter."></p>
+          <p data-ar="اللي يهمني إن الحاجة تطلع سريعة، تشتغل على الموبايل من أول مرة، وتكون واضحة لصاحب البيزنس وللزائر. وعندي خلفية في أمن المعلومات (تدريب وlabs وممارسة بج باونتي)، وبترجم بين العربي والإنجليزي." data-en="What matters to me is that the result is fast, works on a phone first time, and is clear to both the business owner and the visitor. I also have a background in information security (training, labs and bug bounty practice), and I translate between Arabic and English."></p>
+        </div>
+        <div class="skills" data-reveal>
+          <div class="skills__grp">
+            <h4 data-ar="الويب" data-en="Web"></h4>
+            <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li><li>Bootstrap</li></ul>
+          </div>
+          <div class="skills__grp">
+            <h4 data-ar="موبايل" data-en="Mobile"></h4>
+            <ul><li>Flutter</li><li>Dart</li></ul>
+          </div>
+          <div class="skills__grp">
+            <h4 data-ar="أمن" data-en="Security"></h4>
+            <ul><li>OWASP Top 10</li><li>Burp Suite</li><li>Nmap</li><li>Wireshark</li></ul>
+          </div>
+          <div class="skills__grp">
+            <h4 data-ar="أدوات ولغات" data-en="Tools &amp; languages"></h4>
+            <ul><li>Git</li><li>GitHub</li><li>Linux</li><li data-ar="ترجمة عربي/إنجليزي" data-en="Arabic / English translation"></li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="sec__head" data-reveal>
+        <span class="sec__num">04</span>
+        <h2 data-ar="بقدم إيه" data-en="What I do"></h2>
+      </div>
+      <div class="serv">
+        <div class="serv__i" data-reveal>
+          <h3 data-ar="موقع لبيزنسك" data-en="A site for your business"></h3>
+          <p data-ar="صفحة واحدة أو موقع كامل، عربي أو إنجليزي، متوافق مع الموبايل من الأساس." data-en="One page or a full site, Arabic or English, built for mobile from the start."></p>
+        </div>
+        <div class="serv__i" data-reveal>
+          <h3 data-ar="تعديل وإصلاح" data-en="Fixes and edits"></h3>
+          <p data-ar="مشاكل العرض على الموبايل، البطء، وتنظيم الكود في موقع موجود بالفعل." data-en="Mobile layout problems, slow pages, and tidying up the code of a site you already have."></p>
+        </div>
+        <div class="serv__i" data-reveal>
+          <h3 data-ar="تطبيق Flutter" data-en="A Flutter app"></h3>
+          <p data-ar="تطبيق موبايل بواجهة عربية RTL، يشتغل أوفلاين، ويتحول لنسخة ويب." data-en="A mobile app with a right-to-left Arabic interface that works offline and builds to web too."></p>
+        </div>
+        <div class="serv__i" data-reveal>
+          <h3 data-ar="ترجمة" data-en="Translation"></h3>
+          <p data-ar="ترجمة نصوص ومحتوى مواقع بين العربي والإنجليزي، بصياغة طبيعية." data-en="Arabic and English translation for texts and website content, in natural wording."></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <div class="wrap">
+      <div class="sec__head sec__head--dark" data-reveal>
+        <span class="sec__num">05</span>
+        <h2 data-ar="تحب نشتغل مع بعض؟" data-en="Want to work together?"></h2>
+      </div>
+      <p class="contact__p" data-reveal data-ar="ابعتلي تفاصيل مشروعك على الإيميل، أو كلّمني على أي من الحسابات دي." data-en="Send me the details of your project by email, or reach me on any of these."></p>
+      <a class="contact__mail" href="mailto:esmaelmohamed1857@gmail.com" data-reveal>esmaelmohamed1857@gmail.com</a>
+      <div class="contact__links" data-reveal>
+        <a href="https://github.com/somvv3a" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/ismail-mohamed-b51137323" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://mostaql.com/u/esmael_mohamed" target="_blank" rel="noopener">Mostaql <span aria-hidden="true">↗</span></a>
+        <a href="assets/Ismail-Mohamed-CV.pdf" download data-ar="تحميل الـCV <span aria-hidden='true'>↓</span>" data-en="Download CV <span aria-hidden='true'>↓</span>"></a>
+      </div>
+      <footer class="foot">
+        <p data-ar="© 2026 اسماعيل محمد. المواقع والمشاريع المعروضة هنا نماذج وشغل شخصي، مفيش عملاء حقيقيين، والأسماء والأسعار والأرقام اللي جواها أمثلة." data-en="© 2026 Ismael Mohamed. The sites and projects shown here are demos and personal work; no real clients, and the names, prices and numbers inside them are examples."></p>
+      </footer>
+    </div>
+  </section>
+
 </main>
-
-<footer>
-  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;width:100%">
-    <span>© 2026 <span class="ar">إسماعيل محمد — مطور ويب متكامل، بنها، مصر</span><span class="en">Ismael Mohamed — Full-Stack Web Developer, Banha, Egypt</span></span>
-    <a href="mailto:esmaelmohamed1857@gmail.com">esmaelmohamed1857@gmail.com</a>
-  </div>
-</footer>
-
-<script>
-(function(){
-  var root=document.documentElement,btn=document.getElementById('langBtn');
-  function apply(lang){
-    root.setAttribute('data-lang',lang);
-    root.setAttribute('lang',lang);
-    root.setAttribute('dir',lang==='ar'?'rtl':'ltr');
-    btn.textContent=lang==='ar'?'English':'العربية';
-    btn.setAttribute('aria-label',lang==='ar'?'Switch to English':'التبديل للعربية');
-    document.title=lang==='ar'
-      ? 'إسماعيل محمد — مطور ويب متكامل'
-      : 'Ismael Mohamed — Full-Stack Web Developer';
-  }
-  var saved=null;
-  try{saved=localStorage.getItem('lang')}catch(e){}
-  apply(saved==='en'?'en':'ar');
-  btn.addEventListener('click',function(){
-    var next=root.getAttribute('data-lang')==='ar'?'en':'ar';
-    apply(next);
-    try{localStorage.setItem('lang',next)}catch(e){}
-  });
-})();
-</script>
+<script src="main.js"></script>
 </body>
 </html>
