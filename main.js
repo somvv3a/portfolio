@@ -11,7 +11,7 @@
   };
   var labels = {
     ar: { btn: "EN", aria: "Switch to English" },
-    en: { btn: "ع", aria: "التبديل إلى العربية" }
+    en: { btn: "العربية", aria: "التبديل إلى العربية" }
   };
 
   function apply(lang) {
@@ -25,6 +25,11 @@
       nodes[i].innerHTML = nodes[i].getAttribute("data-" + lang);
     }
 
+    var wa = document.querySelectorAll("[data-wa-" + lang + "]");
+    for (var w = 0; w < wa.length; w++) {
+      wa[w].setAttribute("href", wa[w].getAttribute("data-wa-" + lang));
+    }
+
     var imgs = document.querySelectorAll("img[data-alt-ar]");
     for (var j = 0; j < imgs.length; j++) {
       var alt = imgs[j].getAttribute("data-alt-" + lang);
@@ -34,7 +39,6 @@
     if (btn) {
       btn.textContent = labels[lang].btn;
       btn.setAttribute("aria-label", labels[lang].aria);
-      btn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     }
     document.title = titles[lang];
     try { localStorage.setItem(KEY, lang); } catch (e) {}
@@ -42,7 +46,7 @@
 
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
-  apply(saved === "en" ? "en" : "ar");
+  apply(saved === "ar" ? "ar" : "en");
 
   if (btn) {
     btn.addEventListener("click", function () {
