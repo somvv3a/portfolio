@@ -283,6 +283,14 @@ p{margin:0}
   .foot p{font-size:.78rem}
 }
 
+/* a lone last card in a multi-column row sits centered instead of leaving a hole */
+@media (min-width:901px){
+  .grid--demos > .card:last-child:nth-child(3n+1){grid-column:2}
+}
+@media (min-width:621px) and (max-width:900px){
+  .grid--demos > .card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 12px)}
+}
+
 @media (prefers-reduced-motion:reduce){
   html:focus-within{scroll-behavior:auto}
   .marquee__track{animation:none}
