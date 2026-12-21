@@ -64,6 +64,19 @@
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
+  // intro: click or Escape skips it
+  var intro = document.getElementById("intro");
+  if (intro) {
+    var closeIntro = function () {
+      document.documentElement.classList.remove("intro-on");
+      intro.parentNode && intro.parentNode.removeChild(intro);
+    };
+    intro.addEventListener("click", closeIntro);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" || e.keyCode === 27) closeIntro();
+    });
+  }
+
   // reveal on scroll
   var items = document.querySelectorAll("[data-reveal]");
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

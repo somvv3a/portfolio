@@ -20,8 +20,26 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Rubik:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>
+/* intro: plays on every load and refresh, skipped for reduced motion */
+(function(){try{
+  if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  var d=document.documentElement;
+  d.className+=" intro-on";
+  window.setTimeout(function(){d.classList.remove("intro-on");},2800);
+}catch(e){}})();
+</script>
 </head>
 <body>
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__stars"></div>
+  <div class="intro__stage">
+    <div class="intro__mark"></div>
+    <p class="intro__name" data-ar="اسماعيل محمد" data-en="Ismael Mohamed">Ismael Mohamed</p>
+    <p class="intro__line" data-ar="مطوّر ويب Full-Stack" data-en="Full-Stack Web Developer">Full-Stack Web Developer</p>
+  </div>
+  <p class="intro__skip" data-ar="اضغط في أي مكان للتخطي" data-en="Tap anywhere to skip">Tap anywhere to skip</p>
+</div>
 <a class="skip" href="#work" data-ar="تخطَّ إلى الأعمال" data-en="Skip to work">Skip to work</a>
 
 <header class="hdr" id="hdr">
@@ -88,7 +106,7 @@
 
       <div class="grid grid--demos">
         <article class="card" data-reveal="">
-          <a class="card__shot" href="https://regista-store.vercel.app/" target="_blank" rel="noopener">
+          <a class="card__shot" href="https://somvv3a.github.io/regista-store/" target="_blank" rel="noopener">
             <img src="assets/shots/regista.webp" width="780" height="975" loading="lazy" alt="Regista Store — sportswear shop, live site" data-alt-ar="ريجستا ستور — متجر ملابس رياضية شغال" data-alt-en="Regista Store — sportswear shop, live site">
           </a>
           <div class="card__body">
@@ -96,7 +114,7 @@
             <p data-ar="متجر رياضي حقيقي في بنها وبيستقبل طلبات: أقسام للملابس والأحذية والأدوات، منتجات بكل صورها، صفحة منتج بمنتجات مشابهة، وسلة بتجمع الطلب وتبعته على واتساب. الطلبات بتوصل على لوحة تحكم بيدير منها المنتجات والأقسام والطلبات، وصفحة استبدال وتوصيل صاحب المحل بيكتبها بنفسه." data-en="A real sportswear shop in Banha taking orders: categories for clothing, shoes and gear, products with every photo, a product page with related items, and a cart that builds the order and sends it on WhatsApp. Orders land in an admin panel that manages products, categories and orders, plus a returns and delivery page the owner writes himself.">A real sportswear shop in Banha taking orders: categories for clothing, shoes and gear, products with every photo, a product page with related items, and a cart that builds the order and sends it on WhatsApp. Orders land in an admin panel that manages products, categories and orders, plus a returns and delivery page the owner writes himself.</p>
             <div class="card__foot">
               <ul class="tags"><li>HTML</li><li>CSS</li><li>JS</li><li>Supabase</li></ul>
-              <a class="card__link" href="https://regista-store.vercel.app/" target="_blank" rel="noopener" data-ar="زيارة المتجر ↗" data-en="Visit the store ↗">Visit the store ↗</a>
+              <a class="card__link" href="https://somvv3a.github.io/regista-store/" target="_blank" rel="noopener" data-ar="زيارة المتجر ↗" data-en="Visit the store ↗">Visit the store ↗</a>
             </div>
           </div>
         </article>
