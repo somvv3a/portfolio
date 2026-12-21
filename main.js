@@ -46,7 +46,7 @@
 
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
-  apply(saved === "ar" ? "ar" : "en");
+  apply(saved === "en" ? "en" : "ar");
 
   if (btn) {
     btn.addEventListener("click", function () {
