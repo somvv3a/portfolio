@@ -54,7 +54,7 @@
     });
   }
 
-  // header border on scroll
+  // header rule on scroll
   var hdr = document.getElementById("hdr");
   function onScroll() {
     if (!hdr) return;
@@ -63,19 +63,6 @@
   }
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
-
-  // intro: click or Escape skips it
-  var intro = document.getElementById("intro");
-  if (intro) {
-    var closeIntro = function () {
-      document.documentElement.classList.remove("intro-on");
-      intro.parentNode && intro.parentNode.removeChild(intro);
-    };
-    intro.addEventListener("click", closeIntro);
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" || e.keyCode === 27) closeIntro();
-    });
-  }
 
   // reveal on scroll
   var items = document.querySelectorAll("[data-reveal]");
@@ -92,12 +79,12 @@
       entry.target.classList.add("in");
       io.unobserve(entry.target);
     });
-  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
 
   for (var n = 0; n < items.length; n++) io.observe(items[n]);
 
   // safety net: never leave content hidden if the observer stays quiet
   window.setTimeout(function () {
     for (var m = 0; m < items.length; m++) items[m].classList.add("in");
-  }, 1400);
+  }, 1200);
 })();
