@@ -6,8 +6,8 @@
   var btn = document.getElementById("lang");
 
   var titles = {
-    ar: "اسماعيل محمد — مطوّر ويب Full-Stack",
-    en: "Ismael Mohamed — Full-Stack Web Developer"
+    ar: "اسماعيل محمد — مواقع ويب وتطبيقات فلاتر",
+    en: "Ismael Mohamed — Web & Flutter Developer"
   };
   var labels = {
     ar: { btn: "EN", aria: "Switch to English" },
@@ -46,7 +46,9 @@
 
   var saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
-  apply(saved === "en" ? "en" : "ar");
+  var q = "";
+  try { q = new URLSearchParams(location.search).get("lang") || ""; } catch (e) {}
+  apply(q === "en" ? "en" : (saved === "en" ? "en" : "ar"));
 
   if (btn) {
     btn.addEventListener("click", function () {
