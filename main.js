@@ -48,7 +48,7 @@
   try { saved = localStorage.getItem(KEY); } catch (e) {}
   var q = "";
   try { q = new URLSearchParams(location.search).get("lang") || ""; } catch (e) {}
-  apply(q === "en" ? "en" : (saved === "en" ? "en" : "ar"));
+  apply(q === "en" ? "en" : (q === "ar" ? "ar" : (saved === "en" ? "en" : "ar")));
 
   if (btn) {
     btn.addEventListener("click", function () {
