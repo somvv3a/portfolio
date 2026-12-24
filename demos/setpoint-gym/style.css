@@ -7,3 +7,13 @@
 .mast{background:#161a15}.hero{display:block;padding-block:0;background:linear-gradient(140deg,#242f1c 2%,var(--bg) 59%)}.hero-grid{display:grid;gap:1.45rem;padding-block:1.7rem 1.25rem}.hero h1{line-height:.99}.hero .tag{letter-spacing:.03em}.pulse{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--cta);margin-inline-end:.3rem}.hero-photo{border:1px solid var(--border)}.hero-photo img{height:clamp(14rem,55vw,31rem);object-position:center 58%}.hero-photo figcaption{justify-content:space-between;direction:ltr;letter-spacing:.13em;font:600 .68rem/1.3 Arial,sans-serif}.hero-photo figcaption b{color:var(--highlight)}.classes{display:grid;gap:1rem}.classes article{background:var(--panel);border:1px solid var(--border)}.classes img{height:clamp(10rem,44vw,14rem)}.class-info{padding:1rem;position:relative}.class-info b{position:absolute;inset-inline-end:1rem;top:.8rem;color:var(--highlight)}.class-info p{color:var(--muted);font-size:.92rem;margin:.45rem 0 .65rem}.class-info span{border:1px solid var(--border);padding:.18rem .45rem;font-size:.8rem}.plan-surface{background:#1c211c;border-block:1px solid var(--border)}.plans{display:grid;gap:.8rem}.plan{padding:1.2rem;background:var(--bg);border:1px solid var(--border);position:relative}.plan.focus{border-color:var(--cta);background:#252d1c}.label{display:inline-block;color:var(--highlight);font-size:.76rem;margin-bottom:.3rem}.plan h3{font-size:1.4rem}.price{display:flex;align-items:baseline;gap:.45rem;margin-top:.45rem}.price b{font:800 2.3rem/1.2 Arial,sans-serif}.price small{color:var(--muted)}.plan ul{list-style:none;padding:0;margin:.8rem 0;color:var(--muted)}.plan li::before{content:'✓';color:var(--highlight);margin-inline-end:.45rem}.plan .btn{width:100%}
 @media(min-width:680px){.hero-grid{grid-template-columns:.9fr 1.1fr;align-items:center;padding-block:3rem;gap:2rem}.classes,.plans{grid-template-columns:repeat(3,minmax(0,1fr))}.plan{display:flex;flex-direction:column;align-items:start}.plan .btn{margin-top:auto}}
 @media(max-width:679px){.ribbon .wrap{font-size:clamp(.78rem,3.15vw,.95rem);gap:.34rem}.ribbon span{color:var(--ink)}}
+
+/* ---------- icons, smooth scroll ---------- */
+.mark .ic{width:1.15rem;height:1.15rem;vertical-align:0;stroke-width:2.1}
+.btn .ic{width:1rem;height:1rem;vertical-align:-.1rem}
+.close .ic{width:1.1rem;height:1.1rem;vertical-align:0}
+.plan li .ic{width:.95rem;height:.95rem;vertical-align:-.14rem;color:var(--highlight);margin-inline-end:.35rem;flex:none}
+html.lenis,html.lenis body{height:auto}
+html.lenis{scroll-behavior:auto}
+.lenis.lenis-smooth iframe{pointer-events:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
