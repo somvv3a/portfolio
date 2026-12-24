@@ -66,27 +66,90 @@
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  // reveal on scroll
-  var items = document.querySelectorAll("[data-reveal]");
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // ---- motion kit: Lenis smooth scroll, Motion reveals, Lucide icons ----
+  // Runs after the deferred CDN scripts. Every part is optional: if a script
+  // is slow, blocked or fails, the page keeps its static look and stays usable.
+  document.addEventListener("DOMContentLoaded", function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var root = document.documentElement;
+    var M = window.Motion;
+    var EASE = [0.22, 1, 0.36, 1];
 
-  if (reduce || !("IntersectionObserver" in window)) {
-    for (var k = 0; k < items.length; k++) items[k].classList.add("in");
-    return;
-  }
+    // Lucide icons
+    if (window.lucide && window.lucide.createIcons) {
+      try { window.lucide.createIcons({ attrs: { "stroke-width": 1.9 } }); } catch (e) {}
+    }
 
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.add("in");
-      io.unobserve(entry.target);
-    });
-  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
+    // Lenis smooth scrolling
+    var lenis = null;
+    if (!reduce && window.Lenis) {
+      try {
+        lenis = new window.Lenis({ duration: 1.05, smoothWheel: true, touchMultiplier: 1.6 });
+        (function raf(t) { lenis.raf(t); window.requestAnimationFrame(raf); })(0);
+      } catch (e) { lenis = null; }
+    }
+    if (lenis) {
+      var anchors = document.querySelectorAll('a[href^="#"]');
+      for (var a = 0; a < anchors.length; a++) {
+        anchors[a].addEventListener("click", function (ev) {
+          var href = this.getAttribute("href");
+          if (!href || href.length < 2) return;
+          var target = document.querySelector(href);
+          if (!target) return;
+          ev.preventDefault();
+          lenis.scrollTo(target, { offset: -72, duration: 1.1 });
+          if (history.replaceState) history.replaceState(null, "", href);
+        });
+      }
+    }
 
-  for (var n = 0; n < items.length; n++) io.observe(items[n]);
+    // Motion scroll reveals
+    var items = document.querySelectorAll("[data-reveal]");
+    function showAll() {
+      for (var i = 0; i < items.length; i++) items[i].classList.add("in");
+    }
+    if (reduce || !M || !M.inView || !M.animate) { showAll(); return; }
 
-  // safety net: never leave content hidden if the observer stays quiet
-  window.setTimeout(function () {
-    for (var m = 0; m < items.length; m++) items[m].classList.add("in");
-  }, 1200);
+    root.classList.add("motion-on");
+
+    function delayFor(el) {
+      var p = el.parentElement;
+      if (!p) return 0;
+      var sibs = [], i;
+      for (i = 0; i < p.children.length; i++) {
+        if (p.children[i].hasAttribute && p.children[i].hasAttribute("data-reveal")) sibs.push(p.children[i]);
+      }
+      i = sibs.indexOf(el);
+      return i < 1 ? 0 : Math.min(i, 6) * 0.055;
+    }
+
+    for (var n = 0; n < items.length; n++) {
+      (function (el) {
+        M.inView(el, function () {
+          el.classList.add("in");
+          M.animate(el, { opacity: [0, 1], y: [14, 0] },
+            { duration: 0.62, delay: delayFor(el), ease: EASE });
+        }, { amount: 0.1, margin: "0px 0px -6% 0px" });
+      })(items[n]);
+    }
+
+    // hover lift, with the CSS transition as the fallback
+    if (M.hover && window.matchMedia("(hover: hover)").matches) {
+      var lift = document.querySelectorAll(".btn, .item__shot, .shot");
+      for (var h = 0; h < lift.length; h++) {
+        (function (el) {
+          M.hover(el, function () {
+            M.animate(el, { y: -3 }, { duration: 0.2, ease: EASE });
+            return function () { M.animate(el, { y: 0 }, { duration: 0.26, ease: EASE }); };
+          });
+        })(lift[h]);
+      }
+    }
+
+    // safety net: if nothing at all revealed, the script did not run properly,
+    // so put the page back to its static, fully visible state
+    window.setTimeout(function () {
+      if (!document.querySelector("[data-reveal].in")) showAll();
+    }, 2500);
+  });
 })();
