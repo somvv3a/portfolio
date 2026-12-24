@@ -360,3 +360,13 @@ code.k{background:var(--panel-3);border:1px solid var(--line-2);border-radius:5p
 }
 [dir="rtl"] .asset-raw{word-break:normal;overflow-wrap:anywhere}
 @media (max-width:560px){.prog-select{max-width:190px}}
+
+/* ---------- icons, smooth scroll ---------- */
+.ic{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.125em}
+.btn.icon .ic{width:18px;height:18px;vertical-align:0}
+.tabs button{transition:transform .18s ease,background .15s ease,color .15s ease}
+.siteback .ic{width:14px;height:14px}
+html.lenis,html.lenis body{height:auto}
+html.lenis{scroll-behavior:auto}
+.lenis.lenis-smooth iframe{pointer-events:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
