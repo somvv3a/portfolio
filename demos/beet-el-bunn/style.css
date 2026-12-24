@@ -6,3 +6,14 @@
 :root{--bg:#f6f0e2;--ink:#28271f;--muted:#625c4f;--highlight:#9a4a29;--cta:#324536;--cta-text:#fff9e9;--panel:#ebe0ca;--border:#d7cbb5;--radius:.32rem;--picture:.4rem}
 .hero-photo{border-radius:clamp(5rem,15vw,10rem) clamp(5rem,15vw,10rem) .35rem .35rem;border:1px solid #6d4a31}.hero-photo img{object-position:50% 62%}.hero-photo figcaption{background:#324536;color:#fff9e9;justify-content:space-between}.hero-copy h1{line-height:1.06}.filters{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}.filters button{border:1px solid var(--border);background:transparent;color:var(--ink);min-height:44px;padding:.25rem .95rem;border-radius:2rem}.filters button[aria-pressed=true]{background:var(--cta);border-color:var(--cta);color:var(--cta-text)}.menu-list{display:grid;gap:0 2rem}.dish{display:flex;justify-content:space-between;align-items:start;gap:.8rem;padding:1.14rem .1rem;border-top:1px dashed #c1ad92}.dish p{font-size:.88rem;color:var(--muted);margin-top:.3rem}.dish>strong{white-space:nowrap;color:var(--highlight)}.dish strong span{font-size:.75rem}.scenery{background:var(--panel)}.gallery{display:grid;gap:.75rem;grid-template-columns:repeat(2,minmax(0,1fr))}.gallery figure:first-child{grid-column:1/-1}.gallery img{height:clamp(7.3rem,30vw,15rem);border-radius:.4rem}.gallery figure:first-child img{height:clamp(10rem,42vw,18rem);object-position:50% 65%}.gallery figcaption{font-size:.84rem;padding:.4rem 0;color:var(--muted)}
 @media(min-width:680px){.menu-list{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery{grid-template-columns:1fr 1fr 1fr}.gallery figure:first-child{grid-column:auto}.gallery img,.gallery figure:first-child img{height:clamp(12rem,24vw,18rem)}}
+
+/* ---------- icons, smooth scroll ---------- */
+.mark .ic{width:1.2rem;height:1.2rem;vertical-align:0;stroke-width:1.9}
+.btn .ic{width:1rem;height:1rem;vertical-align:-.1rem}
+.close .ic{width:1.1rem;height:1.1rem;vertical-align:0}
+.ribbon b{display:inline-flex;align-items:center}
+.ribbon b .ic{width:1rem;height:1rem;vertical-align:0}
+html.lenis,html.lenis body{height:auto}
+html.lenis{scroll-behavior:auto}
+.lenis.lenis-smooth iframe{pointer-events:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
