@@ -824,3 +824,82 @@ a:hover {
     font-size: .62rem;
   }
 }
+
+/* ==========================================================================
+   Icons, smooth scroll and motion
+   ========================================================================== */
+
+/* Lucide icons (the kit sizes them; these are the site-specific placements) */
+.service .ic {
+  width: 22px;
+  height: 22px;
+  color: var(--accent);
+  margin-bottom: .5rem;
+}
+
+.link-more {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+}
+
+.link-more .ic {
+  width: 15px;
+  height: 15px;
+  transition: transform .18s ease;
+}
+
+.link-more:hover .ic {
+  transform: translateX(3px);
+}
+
+.btn-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .38rem;
+}
+
+.btn-add .ic {
+  width: 14px;
+  height: 14px;
+}
+
+.siteback .ic {
+  width: 14px;
+  height: 14px;
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+html.lenis {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* CSS hover fallback, used only when the motion kit is not running */
+html:not(.motion-on) .btn,
+html:not(.motion-on) .icon-btn {
+  transition: transform .2s ease, background .15s ease, color .15s ease, border-color .15s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .link-more:hover .ic {
+    transform: none;
+  }
+}
