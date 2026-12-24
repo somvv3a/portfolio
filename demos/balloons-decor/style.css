@@ -621,3 +621,11 @@ p{margin:0}
   .brand-text small{display:none}
   .phones{justify-content:center}
 }
+
+/* ---------- icons, smooth scroll ---------- */
+.card .ic{width:1.35rem;height:1.35rem;vertical-align:0;color:var(--gold);margin-bottom:.55rem;stroke-width:1.7}
+.why-list li .ic{width:1.15rem;height:1.15rem;vertical-align:-.18rem;color:var(--gold);margin-inline-end:.4rem;stroke-width:1.7}
+html.lenis,html.lenis body{height:auto}
+html.lenis{scroll-behavior:auto}
+.lenis.lenis-smooth iframe{pointer-events:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
