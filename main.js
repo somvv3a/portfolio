@@ -127,8 +127,8 @@
       (function (el) {
         M.inView(el, function () {
           el.classList.add("in");
-          M.animate(el, { opacity: [0, 1], y: [14, 0] },
-            { duration: 0.62, delay: delayFor(el), ease: EASE });
+          M.animate(el, { opacity: [0, 1], y: [30, 0], scale: [0.975, 1] },
+            { duration: 0.8, delay: delayFor(el), ease: EASE });
         }, { amount: 0.1, margin: "0px 0px -6% 0px" });
       })(items[n]);
     }
