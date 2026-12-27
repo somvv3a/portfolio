@@ -170,9 +170,10 @@ a:hover .arw,.btn:hover .arw{transform:translate(2px,-2px)}
   font-size:clamp(50px,13.3vw,174px);line-height:.84;letter-spacing:-.035em;
   color:var(--cream);
 }
+html[lang=en] .hero__stage{align-items:flex-end}
 html[lang=en] .hero__name{
   font-family:var(--display-en);font-weight:400;letter-spacing:-.005em;
-  text-transform:uppercase;font-size:clamp(58px,16.5vw,206px);line-height:.8;
+  text-transform:uppercase;font-size:clamp(52px,14.6vw,182px);line-height:.8;text-align:end;
 }
 .hero__name .line{display:block;overflow:hidden;padding-block:.06em}
 html[dir=rtl] .hero__name .line:first-child{margin-bottom:-.06em}
@@ -369,7 +370,8 @@ html[lang=en] .num b{font-family:var(--display-en);font-weight:400}
   .hero__role{display:none}
   .hero__stage{flex-direction:column;align-items:center;justify-content:flex-end}
   .hero__name{font-size:clamp(42px,14.6vw,88px);line-height:.92;text-align:center;margin-bottom:clamp(8px,2vh,18px)}
-  html[lang=en] .hero__name{font-size:clamp(44px,15vw,92px)}
+  html[lang=en] .hero__stage{align-items:flex-end}
+html[lang=en] .hero__name{font-size:clamp(44px,15vw,92px)}
   .hero__photo{position:relative;height:min(46svh,380px);max-width:74vw;margin:0;border-radius:110px 110px 12px 12px}
   .hero__bottom{grid-template-columns:1fr}
   .hero__loc{justify-self:start}
