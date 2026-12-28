@@ -1002,3 +1002,20 @@ a, button {
   .row__desc { -webkit-line-clamp: 3; }
 }
 input, textarea, select { font-size: var(--fs-16); }
+
+/* font-scale floor: nothing below 12px (ui-ux-pro-max font-scale) */
+.eyebrow { font-size: var(--fs-12); }
+.spec dt { font-size: var(--fs-12); }
+.strip__label { font-size: var(--fs-12); }
+.index__stage figcaption { font-size: var(--fs-12); }
+.row__no { font-size: var(--fs-12); }
+.row__title em { font-size: var(--fs-12); }
+.mini a small { font-size: var(--fs-12); }
+.demo__state { font-size: var(--fs-12); }
+.demo__proof b { font-size: var(--fs-12); }
+.facts dt { font-size: var(--fs-12); }
+.contact small { font-size: var(--fs-12); }
+.foot__other { font-size: var(--fs-12); }
+
+/* nav wordmark is a control too: give it the 44px target */
+.nav__mark { min-height: var(--target); display: inline-flex; align-items: center; gap: var(--sp-2); }
