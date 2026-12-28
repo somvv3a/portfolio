@@ -674,12 +674,18 @@ h2 em { font-style: normal; color: var(--accent); }
   margin-top: 16px;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
+  gap: 8px;
   font-size: 14px;
-  border-bottom: 1px solid var(--accent);
-  color: var(--accent);
-  padding-bottom: 2px;
+  font-weight: 500;
+  padding: 11px 18px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  transition: background .15s, border-color .15s;
 }
+.demo__link:hover { background: #084a3f; border-color: #084a3f; }
+.demo__link:active { transform: translateY(1px); }
 
 /* ---------- services ---------- */
 
