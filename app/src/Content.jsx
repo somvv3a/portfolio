@@ -82,10 +82,21 @@ export function Content() {
           </a>
         </article>
         <article className="card reveal">
+          <a href="https://bloom-device-cmi2r.ship.place/" target="_blank" rel="noopener" className="card__link">
+            <div className="card__media"><img src="assets/shots/kharitat-tariq.webp" width="1200" height="750" loading="lazy" decoding="async" alt="خريطة الطريق — الصفحة الرئيسية: محطات الطريق وأذكار الصباح وورد القرآن" /></div>
+            <div className="card__body">
+              <p className="card__kicker"><span className="idx">02</span> <span data-en="WEB APP" data-ar="تطبيق ويب">تطبيق ويب</span></p>
+              <h3 className="card__title"><span className="ar" data-en="The Road Map" data-ar="خريطة الطريق">خريطة الطريق</span> <span className="latin">ROAD MAP</span></h3>
+              <p className="card__desc" data-en="An Islamic app that runs in the browser: the whole Quran, 114 surahs and 604 pages, with the Muyassar tafsir and recitation by several reciters; morning and evening adhkar with counters; the Forty Hadith with Bukhari and Muslim and their explanations; prophetic medicine; duas sorted by occasion; a seerah map with the companions' stories in audio and text; and a 27-step study path with a progress counter." data-ar="تطبيق إسلامي كامل بيشتغل في المتصفح: المصحف كله ١١٤ سورة و٦٠٤ صفحات بالتفسير الميسر وتلاوة بأصوات قراء، وأذكار الصباح والمساء بعدّادات، والأربعين النووية والبخاري ومسلم بشرح، والطب النبوي، وأدعية مصنفة، وخريطة السيرة النبوية وقصص الصحابة صوتًا ومكتوبًا، ومسار البناء المنهجي في ٢٧ خطوة بعدّاد تقدم.">تطبيق إسلامي كامل بيشتغل في المتصفح: المصحف كله ١١٤ سورة و٦٠٤ صفحات بالتفسير الميسر وتلاوة بأصوات قراء، وأذكار الصباح والمساء بعدّادات، والأربعين النووية والبخاري ومسلم بشرح، والطب النبوي، وأدعية مصنفة، وخريطة السيرة النبوية وقصص الصحابة صوتًا ومكتوبًا، ومسار البناء المنهجي في ٢٧ خطوة بعدّاد تقدم.</p>
+              <span className="card__cta"><span data-en="Open the app" data-ar="افتح التطبيق">افتح التطبيق</span> <span className="arw">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article className="card reveal">
           <a href="demos/balloons-decor/" className="card__link">
             <div className="card__media"><img src="assets/shots/balloons-shot.webp" width="1200" height="750" loading="lazy" decoding="async" alt="بالونز ديكور — عرض التصميم" /></div>
             <div className="card__body">
-              <p className="card__kicker"><span className="idx">02</span> <span data-en="REAL BUSINESS · PROPOSAL" data-ar="بزنس حقيقي · عرض">بزنس حقيقي · عرض</span></p>
+              <p className="card__kicker"><span className="idx">03</span> <span data-en="REAL BUSINESS · PROPOSAL" data-ar="بزنس حقيقي · عرض">بزنس حقيقي · عرض</span></p>
               <h3 className="card__title"><span className="ar" data-en="Balloons Decor" data-ar="بالونز ديكور">بالونز ديكور</span> <span className="latin">BALLOONS DECOR</span></h3>
               <p className="card__desc" data-en="A design proposal for an events-decor business in Banha: koshas, engagement and wedding setups, a gallery from their own work, packages without invented prices, and booking on WhatsApp. The page states it is an unofficial proposal." data-ar="عرض تصميم لبزنس ديكورات مناسبات حقيقي في بنها: كوش وديكورات خطوبة وفرح، معرض صور من شغلهم، باقات من غير أسعار وهمية، وحجز على واتساب. الصفحة مكتوب عليها إنها عرض تصميم غير رسمي.">عرض تصميم لبزنس ديكورات مناسبات حقيقي في بنها: كوش وديكورات خطوبة وفرح، معرض صور من شغلهم، باقات من غير أسعار وهمية، وحجز على واتساب. الصفحة مكتوب عليها إنها عرض تصميم غير رسمي.</p>
               <span className="card__cta"><span data-en="See the proposal" data-ar="شوف العرض">شوف العرض</span> <span className="arw">↗</span></span>
@@ -96,7 +107,7 @@ export function Content() {
           <a href="demos/bugbounty-workbench/" className="card__link">
             <div className="card__media"><img src="assets/shots/bugbounty.webp" width="1200" height="750" loading="lazy" decoding="async" alt="وركبِنش — أداة تخطيط بج باونتي" /></div>
             <div className="card__body">
-              <p className="card__kicker"><span className="idx">03</span> <span data-en="WEB TOOL" data-ar="أداة ويب">أداة ويب</span></p>
+              <p className="card__kicker"><span className="idx">04</span> <span data-en="WEB TOOL" data-ar="أداة ويب">أداة ويب</span></p>
               <h3 className="card__title"><span className="ar" data-en="Workbench" data-ar="وركبِنش">وركبِنش</span> <span className="latin">WORKBENCH</span></h3>
               <p className="card__desc" data-en="Turns a bug bounty program scope into a checklist per asset, tracks findings, and exports a report ready to submit." data-ar="أداة بتحوّل سكوب برنامج بج باونتي لقائمة شيك ليست لكل أصل، بتتابع الـfindings، وبتطلّع تقرير جاهز للتقديم.">أداة بتحوّل سكوب برنامج بج باونتي لقائمة شيك ليست لكل أصل، بتتابع الـfindings، وبتطلّع تقرير جاهز للتقديم.</p>
               <span className="card__cta"><span data-en="Try the tool" data-ar="جرّب الأداة">جرّب الأداة</span> <span className="arw">↗</span></span>
@@ -107,7 +118,7 @@ export function Content() {
           <a href="demos/gov-paperwork-guide/" className="card__link">
             <div className="card__media"><img src="assets/shots/govpaper.webp" width="1200" height="750" loading="lazy" decoding="async" alt="ورقي — دليل الأوراق الحكومية" /></div>
             <div className="card__body">
-              <p className="card__kicker"><span className="idx">04</span> <span data-en="WEB TOOL" data-ar="أداة ويب">أداة ويب</span></p>
+              <p className="card__kicker"><span className="idx">05</span> <span data-en="WEB TOOL" data-ar="أداة ويب">أداة ويب</span></p>
               <h3 className="card__title"><span className="ar" data-en="Waraqi" data-ar="ورقي">ورقي</span> <span className="latin">WARAQI</span></h3>
               <p className="card__desc" data-en="A web app that collects the steps, fees and issuing office for more than 30 government documents, with search and category filters." data-ar="تطبيق ويب بيجمع خطوات ورسوم ومكتب استخراج لأكتر من ٣٠ ورقة حكومية، مع بحث وفلاتر أقسام.">تطبيق ويب بيجمع خطوات ورسوم ومكتب استخراج لأكتر من ٣٠ ورقة حكومية، مع بحث وفلاتر أقسام.</p>
               <span className="card__cta"><span data-en="Try the tool" data-ar="جرّب الأداة">جرّب الأداة</span> <span className="arw">↗</span></span>
@@ -118,21 +129,10 @@ export function Content() {
           <a href="https://somvv3a.github.io/josoor/" target="_blank" rel="noopener" className="card__link">
             <div className="card__media"><img src="assets/shots/tawasul.webp" width="1200" height="750" loading="lazy" decoding="async" alt="تواصل — نموذج أولي للصم والبكم" /></div>
             <div className="card__body">
-              <p className="card__kicker"><span className="idx">05</span> <span data-en="PROTOTYPE" data-ar="نموذج أولي">نموذج أولي</span></p>
+              <p className="card__kicker"><span className="idx">06</span> <span data-en="PROTOTYPE" data-ar="نموذج أولي">نموذج أولي</span></p>
               <h3 className="card__title"><span className="ar" data-en="Tawasul" data-ar="تواصل">تواصل</span> <span className="latin">TAWASUL</span></h3>
               <p className="card__desc" data-en="Listens to Arabic speech in the browser, writes it on screen live, and a drawn character signs a limited vocabulary when the words match. A prototype, not sign language translation." data-ar="بيسمع الكلام العربي في المتصفح ويكتبه على الشاشة لحظيًا، وشخصية كرتونية بتشير قاموس محدود لما الكلام يطابق. نموذج أولي، مش ترجمة لغة إشارة.">بيسمع الكلام العربي في المتصفح ويكتبه على الشاشة لحظيًا، وشخصية كرتونية بتشير قاموس محدود لما الكلام يطابق. نموذج أولي، مش ترجمة لغة إشارة.</p>
               <span className="card__cta"><span data-en="Try the prototype" data-ar="جرّب النموذج">جرّب النموذج</span> <span className="arw">↗</span></span>
-            </div>
-          </a>
-        </article>
-        <article className="card reveal">
-          <a href="https://bloom-device-cmi2r.ship.place/" target="_blank" rel="noopener" className="card__link">
-            <div className="card__media"><img src="assets/shots/kharitat-tariq.webp" width="1200" height="750" loading="lazy" decoding="async" alt="خريطة الطريق — الصفحة الرئيسية: محطات الطريق وأذكار الصباح وورد القرآن" /></div>
-            <div className="card__body">
-              <p className="card__kicker"><span className="idx">06</span> <span data-en="WEB APP" data-ar="تطبيق ويب">تطبيق ويب</span></p>
-              <h3 className="card__title"><span className="ar" data-en="The Road Map" data-ar="خريطة الطريق">خريطة الطريق</span> <span className="latin">ROAD MAP</span></h3>
-              <p className="card__desc" data-en="An Islamic app that runs in the browser: the whole Quran, 114 surahs and 604 pages, with the Muyassar tafsir and recitation by several reciters; morning and evening adhkar with counters; the Forty Hadith with Bukhari and Muslim and their explanations; prophetic medicine; duas sorted by occasion; a seerah map with the companions' stories in audio and text; and a 27-step study path with a progress counter." data-ar="تطبيق إسلامي كامل بيشتغل في المتصفح: المصحف كله ١١٤ سورة و٦٠٤ صفحات بالتفسير الميسر وتلاوة بأصوات قراء، وأذكار الصباح والمساء بعدّادات، والأربعين النووية والبخاري ومسلم بشرح، والطب النبوي، وأدعية مصنفة، وخريطة السيرة النبوية وقصص الصحابة صوتًا ومكتوبًا، ومسار البناء المنهجي في ٢٧ خطوة بعدّاد تقدم.">تطبيق إسلامي كامل بيشتغل في المتصفح: المصحف كله ١١٤ سورة و٦٠٤ صفحات بالتفسير الميسر وتلاوة بأصوات قراء، وأذكار الصباح والمساء بعدّادات، والأربعين النووية والبخاري ومسلم بشرح، والطب النبوي، وأدعية مصنفة، وخريطة السيرة النبوية وقصص الصحابة صوتًا ومكتوبًا، ومسار البناء المنهجي في ٢٧ خطوة بعدّاد تقدم.</p>
-              <span className="card__cta"><span data-en="Open the app" data-ar="افتح التطبيق">افتح التطبيق</span> <span className="arw">↗</span></span>
             </div>
           </a>
         </article>
