@@ -40,7 +40,7 @@ export function Content() {
           <span data-en="complete Flutter apps" data-ar="تطبيقات فلاتر كاملة">تطبيقات فلاتر كاملة</span>
         </div>
         <div className="num reveal">
-          <b>5</b>
+          <b>6</b>
           <span data-en="web projects, live" data-ar="مشاريع ويب منشورة">مشاريع ويب منشورة</span>
         </div>
       </div>
@@ -67,7 +67,7 @@ export function Content() {
       <div className="head">
         <p className="eyebrow"><span data-en="SELECTED WORK" data-ar="أعمال مختارة">أعمال مختارة</span></p>
         <h2 className="h2"><span data-en="Web" data-ar="مشاريع">مشاريع</span> <em data-en="work" data-ar="الويب">الويب</em></h2>
-        <p className="head__note" data-en="Five web builds: a store running for a real client, a design proposal for a real business, two tools and one prototype." data-ar="خمس شغلانات ويب: متجر شغال لعميل حقيقي، عرض تصميم لبزنس حقيقي، أداتين، ونموذج أولي.">خمس شغلانات ويب: متجر شغال لعميل حقيقي، عرض تصميم لبزنس حقيقي، أداتين، ونموذج أولي.</p>
+        <p className="head__note" data-en="Six web builds: a store running for a real client, a design proposal for a real business, two tools, an Islamic app and a prototype." data-ar="ستة شغلانات ويب: متجر شغال لعميل حقيقي، عرض تصميم لبزنس حقيقي، أداتين، تطبيق إسلامي، ونموذج أولي.">ستة شغلانات ويب: متجر شغال لعميل حقيقي، عرض تصميم لبزنس حقيقي، أداتين، تطبيق إسلامي، ونموذج أولي.</p>
       </div>
       <div className="cards">
         <article className="card card--feature reveal">
@@ -122,6 +122,17 @@ export function Content() {
               <h3 className="card__title"><span className="ar" data-en="Tawasul" data-ar="تواصل">تواصل</span> <span className="latin">TAWASUL</span></h3>
               <p className="card__desc" data-en="Listens to Arabic speech in the browser, writes it on screen live, and a drawn character signs a limited vocabulary when the words match. A prototype, not sign language translation." data-ar="بيسمع الكلام العربي في المتصفح ويكتبه على الشاشة لحظيًا، وشخصية كرتونية بتشير قاموس محدود لما الكلام يطابق. نموذج أولي، مش ترجمة لغة إشارة.">بيسمع الكلام العربي في المتصفح ويكتبه على الشاشة لحظيًا، وشخصية كرتونية بتشير قاموس محدود لما الكلام يطابق. نموذج أولي، مش ترجمة لغة إشارة.</p>
               <span className="card__cta"><span data-en="Try the prototype" data-ar="جرّب النموذج">جرّب النموذج</span> <span className="arw">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article className="card reveal">
+          <a href="https://bloom-device-cmi2r.ship.place/" target="_blank" rel="noopener" className="card__link">
+            <div className="card__media"><img src="assets/shots/kharitat-tariq.webp" width="1200" height="750" loading="lazy" decoding="async" alt="خريطة الطريق — الصفحة الرئيسية: محطات الطريق وأذكار الصباح وورد القرآن" /></div>
+            <div className="card__body">
+              <p className="card__kicker"><span className="idx">06</span> <span data-en="WEB APP" data-ar="تطبيق ويب">تطبيق ويب</span></p>
+              <h3 className="card__title"><span className="ar" data-en="The Road Map" data-ar="خريطة الطريق">خريطة الطريق</span> <span className="latin">ROAD MAP</span></h3>
+              <p className="card__desc" data-en="An Islamic app that runs in the browser: the whole Quran, 114 surahs and 604 pages, with the Muyassar tafsir and recitation by several reciters; morning and evening adhkar with counters; the Forty Hadith with Bukhari and Muslim and their explanations; prophetic medicine; duas sorted by occasion; a seerah map with the companions' stories in audio and text; and a 27-step study path with a progress counter." data-ar="تطبيق إسلامي كامل بيشتغل في المتصفح: المصحف كله ١١٤ سورة و٦٠٤ صفحات بالتفسير الميسر وتلاوة بأصوات قراء، وأذكار الصباح والمساء بعدّادات، والأربعين النووية والبخاري ومسلم بشرح، والطب النبوي، وأدعية مصنفة، وخريطة السيرة النبوية وقصص الصحابة صوتًا ومكتوبًا، ومسار البناء المنهجي في ٢٧ خطوة بعدّاد تقدم.">تطبيق إسلامي كامل بيشتغل في المتصفح: المصحف كله ١١٤ سورة و٦٠٤ صفحات بالتفسير الميسر وتلاوة بأصوات قراء، وأذكار الصباح والمساء بعدّادات، والأربعين النووية والبخاري ومسلم بشرح، والطب النبوي، وأدعية مصنفة، وخريطة السيرة النبوية وقصص الصحابة صوتًا ومكتوبًا، ومسار البناء المنهجي في ٢٧ خطوة بعدّاد تقدم.</p>
+              <span className="card__cta"><span data-en="Open the app" data-ar="افتح التطبيق">افتح التطبيق</span> <span className="arw">↗</span></span>
             </div>
           </a>
         </article>
