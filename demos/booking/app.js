@@ -75,11 +75,12 @@
   function buildDays() {
     elDays.innerHTML = "";
     var today = new Date();
+    var nowMin = today.getHours() * 60 + today.getMinutes();
     for (var i = 0; i < 14; i++) {
       var d = new Date(today.getTime() + i * 864e5);
       var btn = document.createElement("button");
       btn.type = "button";
-      var closed = d.getDay() === CLOSED_DOW;
+      var closed = d.getDay() === CLOSED_DOW || (i === 0 && nowMin >= CLOSE * 60 - 30);
       btn.disabled = closed;
       btn.innerHTML = '<span class="dow">' + d.toLocaleDateString("ar-EG", { weekday: "short" }) + "</span>" +
         '<span class="num">' + d.getDate() + "</span>" +
