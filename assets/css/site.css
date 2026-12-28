@@ -504,6 +504,8 @@ h2 em { font-style: normal; color: var(--accent); }
   grid-area: thumb;
   display: block;
   width: 100%;
+  height: auto;
+  max-height: 104px;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: top center;
