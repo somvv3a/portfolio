@@ -1,0 +1,133 @@
+:root {
+  --ink: #14181d;
+  --muted: #5d6875;
+  --line: #d8dee4;
+  --bg: #ffffff;
+  --accent: #175c4c;
+  --err: #a3231f;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #f7f8f9;
+}
+.bar strong { font-size: 17px; letter-spacing: -.01em; }
+
+.cart-btn {
+  font: inherit;
+  font-size: 13.5px;
+  padding: 7px 12px;
+  border: 1px solid var(--ink);
+  background: #fff;
+  cursor: pointer;
+}
+.cart-btn span { font-weight: 700; margin-inline-start: 4px; }
+
+.page { padding: 22px 18px 40px; max-width: 760px; margin: 0 auto; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.01em; }
+.lede { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+
+.filters { display: flex; gap: 8px; margin-bottom: 16px; }
+.chip {
+  font: inherit;
+  font-size: 13px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  cursor: pointer;
+  border-radius: 999px;
+}
+.chip.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+.grid {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.item {
+  border: 1px solid var(--line);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: #fff;
+}
+.item__name { font-weight: 600; font-size: 14px; }
+.item__price { color: var(--muted); font-size: 13px; }
+.add {
+  font: inherit;
+  font-size: 12.5px;
+  margin-top: auto;
+  padding: 7px 10px;
+  border: 1px solid var(--accent);
+  background: #fff;
+  color: var(--accent);
+  cursor: pointer;
+}
+.add:hover { background: var(--accent); color: #fff; }
+
+.cart {
+  margin-top: 22px;
+  border: 1px solid var(--line);
+  border-inline-start: 3px solid var(--accent);
+  padding: 14px 16px;
+}
+.cart h2 { font-size: 15px; margin: 0 0 6px; }
+.cart p { margin: 0 0 10px; font-size: 14px; }
+.cart b { font-size: 17px; }
+
+.btn {
+  font: inherit;
+  font-size: 13.5px;
+  padding: 9px 16px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  background: #fff;
+  cursor: pointer;
+}
+.btn--dark { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+.form {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  display: grid;
+  gap: 10px;
+  max-width: 360px;
+}
+.form h2 { font-size: 15px; margin: 0; }
+label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+input {
+  font: inherit;
+  font-size: 14px;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+}
+input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.err { color: var(--err); font-size: 12.5px; margin: 0; min-height: 18px; }
+.ok { color: var(--accent); font-size: 13px; margin: 0; min-height: 18px; }
+
+/* the checker flips this class to show what a small layout change does */
+body.shifted .bar { padding-top: 26px; }
+body.shifted .add { padding: 13px 10px; }
+body.shifted h1 { margin-bottom: 18px; }

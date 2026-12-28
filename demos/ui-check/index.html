@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI Check — فاحص واجهة بيشتغل فعلًا</title>
+<meta name="description" content="أداة بتشغّل خطوات على صفحة حقيقية وتتأكد من النتيجة، وبتقارن تخطيط الصفحة قبل وبعد التعديل.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="../">UI Check<span>·</span></a>
+    <p class="top__note">فاحص واجهة: بيشغّل خطوات على صفحة حقيقية، ويتأكد من النتيجة، ويقارن التخطيط.</p>
+    <a class="top__back" href="../../#tools">رجوع للبورتفوليو ↗</a>
+  </div>
+</header>
+
+<main class="shell">
+
+  <section class="stage-wrap">
+    <div class="stage-bar">
+      <div class="sizes" role="group" aria-label="عرض الشاشة">
+        <button class="size is-on" data-w="390" type="button">موبايل ٣٩٠</button>
+        <button class="size" data-w="768" type="button">تابلت ٧٦٨</button>
+        <button class="size" data-w="1280" type="button">ديسكتوب ١٢٨٠</button>
+      </div>
+      <p class="stage-url" id="stage-url">demos/ui-check/target/</p>
+    </div>
+    <div class="stage" id="stage">
+      <iframe id="frame" title="الصفحة تحت الفحص" src="target/index.html" scrolling="no"></iframe>
+    </div>
+    <div class="controls">
+      <button class="btn btn--dark" id="run" type="button">شغّل الفحص</button>
+      <button class="btn" id="snap" type="button">خد بصمة للتخطيط</button>
+      <button class="btn" id="diff" type="button">قارن بالبصمة</button>
+      <button class="btn btn--ghost" id="mutate" type="button">اعمل تعديل صغير في الصفحة</button>
+    </div>
+    <p class="hint">التعديل الصغير بيزوّد مسافات الهيدر وبيكبّر الأزرار — يعني بالظبط الحاجة اللي بتكسر شكل الصفحة من غير ما حد ياخد باله. خد بصمة الأول، بعدين اضغط التعديل، بعدين قارن.</p>
+  </section>
+
+  <section class="report" aria-live="polite">
+    <div class="report__head">
+      <h1>التقرير</h1>
+      <p class="score" id="score">لسه ما اتشغّلش</p>
+    </div>
+    <ol class="log" id="log">
+      <li class="log__idle">اضغط «شغّل الفحص» وكل خطوة هتظهر هنا بنتيجتها وزمنها.</li>
+    </ol>
+    <div class="audit" id="audit" hidden></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>الأداة بتشتغل جوه المتصفح على صفحة من نفس الموقع — مفيش سيرفر ولا حساب. الفحص نفسه هو اللي بيحرّك الصفحة: بيدوس، بيكتب، وبيقرأ النتيجة.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دُكّان — صفحة تحت الفحص</title>
+<link rel="stylesheet" href="target.css">
+</head>
+<body>
+
+<header class="bar" data-test="header">
+  <strong>دُكّان</strong>
+  <button class="cart-btn" data-test="cart-open" type="button">
+    السلة <span data-test="cart-count">0</span>
+  </button>
+</header>
+
+<main class="page">
+  <h1 data-test="title">حاجات بسيطة، أسعار واضحة</h1>
+  <p class="lede">صفحة صغيرة بتتفحص بأداة UI Check: فلتر أقسام، سلة بتعد، ونموذج بيتحقق من المدخلات.</p>
+
+  <div class="filters" data-test="filters">
+    <button class="chip is-on" data-cat="all" type="button">الكل</button>
+    <button class="chip" data-cat="wear" type="button">ملابس</button>
+    <button class="chip" data-cat="tools" type="button">أدوات</button>
+  </div>
+
+  <ul class="grid" data-test="grid">
+    <li class="item" data-cat="wear" data-test="item">
+      <span class="item__name">تيشيرت قطن</span>
+      <span class="item__price" data-price="180">١٨٠ ج</span>
+      <button class="add" type="button" data-test="add">أضف للسلة</button>
+    </li>
+    <li class="item" data-cat="wear" data-test="item">
+      <span class="item__name">هودي رمادي</span>
+      <span class="item__price" data-price="420">٤٢٠ ج</span>
+      <button class="add" type="button" data-test="add">أضف للسلة</button>
+    </li>
+    <li class="item" data-cat="wear" data-test="item">
+      <span class="item__name">كاب شمس</span>
+      <span class="item__price" data-price="120">١٢٠ ج</span>
+      <button class="add" type="button" data-test="add">أضف للسلة</button>
+    </li>
+    <li class="item" data-cat="tools" data-test="item">
+      <span class="item__name">مفك متعدد</span>
+      <span class="item__price" data-price="95">٩٥ ج</span>
+      <button class="add" type="button" data-test="add">أضف للسلة</button>
+    </li>
+    <li class="item" data-cat="tools" data-test="item">
+      <span class="item__name">شريط قياس</span>
+      <span class="item__price" data-price="60">٦٠ ج</span>
+      <button class="add" type="button" data-test="add">أضف للسلة</button>
+    </li>
+    <li class="item" data-cat="tools" data-test="item">
+      <span class="item__name">كشاف صغير</span>
+      <span class="item__price" data-price="150">١٥٠ ج</span>
+      <button class="add" type="button" data-test="add">أضف للسلة</button>
+    </li>
+  </ul>
+
+  <section class="cart" data-test="cart" hidden>
+    <h2>السلة</h2>
+    <p>الإجمالي: <b data-test="total">٠</b> ج</p>
+    <button class="btn" data-test="checkout" type="button">إتمام الطلب</button>
+  </section>
+
+  <form class="form" data-test="form" novalidate>
+    <h2>الطلب</h2>
+    <label>الاسم
+      <input type="text" name="name" data-test="name" autocomplete="off">
+    </label>
+    <label>الموبايل
+      <input type="tel" name="phone" data-test="phone" inputmode="numeric" autocomplete="off">
+    </label>
+    <p class="err" data-test="error" role="alert"></p>
+    <button class="btn btn--dark" type="submit" data-test="submit">أكّد الطلب</button>
+    <p class="ok" data-test="success" role="status"></p>
+  </form>
+</main>
+
+<script src="target.js"></script>
+</body>
+</html>

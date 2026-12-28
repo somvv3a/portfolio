@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حجز مواعيد — فلو حجز كامل في المتصفح</title>
+<meta name="description" content="حجز مواعيد عربي: خدمات بمدد مختلفة، مواعيد متاحة بتتحسب من مواعيد العمل، حجز بيتخزن، ورسالة تأكيد واتساب.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top__in">
+    <a class="brand" href="../">حجز مواعيد<span>·</span></a>
+    <p class="top__note">فلو حجز كامل: الخدمة، اليوم، الميعاد، والتأكيد — كله من غير سيرفر.</p>
+    <a class="top__back" href="../../#tools">رجوع للبورتفوليو ↗</a>
+  </div>
+</header>
+
+<main class="shell">
+
+  <section class="panel panel--book">
+    <ol class="steps" aria-label="خطوات الحجز">
+      <li class="step is-on" data-step="1"><span>١</span> الخدمة</li>
+      <li class="step" data-step="2"><span>٢</span> اليوم</li>
+      <li class="step" data-step="3"><span>٣</span> الميعاد</li>
+      <li class="step" data-step="4"><span>٤</span> التأكيد</li>
+    </ol>
+
+    <div class="block" id="b1">
+      <h2>اختار الخدمة</h2>
+      <ul class="services" id="services"></ul>
+    </div>
+
+    <div class="block" id="b2" hidden>
+      <h2>اختار اليوم</h2>
+      <div class="days" id="days"></div>
+    </div>
+
+    <div class="block" id="b3" hidden>
+      <h2>المواعيد المتاحة <small id="b3-sub"></small></h2>
+      <div class="slots" id="slots"></div>
+    </div>
+
+    <div class="block" id="b4" hidden>
+      <h2>بياناتك</h2>
+      <div class="sum" id="sum"></div>
+      <form id="form" novalidate>
+        <label>الاسم
+          <input id="f-name" type="text" autocomplete="off" placeholder="اسمك">
+        </label>
+        <label>الموبايل
+          <input id="f-phone" type="tel" inputmode="numeric" autocomplete="off" placeholder="01xxxxxxxxx">
+        </label>
+        <p class="err" id="err" role="alert"></p>
+        <button class="btn btn--dark" type="submit">أكّد الحجز</button>
+      </form>
+      <div class="done" id="done" hidden>
+        <p class="done__mark">تم الحجز</p>
+        <p id="done-text"></p>
+        <div class="done__acts">
+          <a class="btn btn--wa" id="wa" href="#" target="_blank" rel="noopener">ابعت التأكيد واتساب</a>
+          <button class="btn btn--ghost" id="again" type="button">حجز تاني</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="panel panel--owner">
+    <div class="owner__head">
+      <h2>لوحة صاحب المكان</h2>
+      <p>الحجوزات بتتخزن على الجهاز، وبتظهر هنا زي ما العميل حجزها.</p>
+    </div>
+    <div class="owner__date" id="owner-date"></div>
+    <ul class="bookings" id="bookings"></ul>
+    <p class="owner__foot" id="owner-count"></p>
+  </aside>
+
+</main>
+
+<footer class="foot">
+  <p>الفكرة: الصفحة دي بتشتغل لوحدها على أي استضافة ثابتة. لو حبيت الحجز يوصل لصاحب المكان على طول، بنضيف له API بسيط — نفس الواجهة بالظبط.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عرض سعر — مولّد عروض أسعار بيشتغل في المتصفح</title>
+<meta name="description" content="مولّد عروض أسعار عربي: بنود وكميات وضريبة، إجمالي بيتحسب لوحده، طباعة PDF من المتصفح، ورسالة واتساب جاهزة.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top no-print">
+  <div class="top__in">
+    <a class="brand" href="../">عرض سعر<span>·</span></a>
+    <p class="top__note">مولّد عروض أسعار: تكتب البنود، الإجمالي بيتحسب لوحده، وتطبع أو تبعته واتساب.</p>
+    <a class="top__back" href="../../#tools">رجوع للبورتفوليو ↗</a>
+  </div>
+</header>
+
+<main class="shell">
+
+  <section class="sheet" id="sheet">
+    <div class="sheet__head">
+      <div>
+        <p class="doc-label">عرض سعر</p>
+        <h1 id="doc-title">موقعك للتصميم والتطوير</h1>
+        <p class="doc-sub">بنها — مصر · <span dir="ltr">+20 104 068 5877</span></p>
+      </div>
+      <dl class="doc-meta">
+        <div><dt>رقم العرض</dt><dd id="m-no">—</dd></div>
+        <div><dt>التاريخ</dt><dd id="m-date">—</dd></div>
+        <div><dt>صالح لحد</dt><dd id="m-valid">—</dd></div>
+      </dl>
+    </div>
+
+    <div class="client">
+      <label>العميل
+        <input id="f-client" type="text" placeholder="اسم العميل أو الشركة" autocomplete="off">
+      </label>
+      <label>تليفون / إيميل
+        <input id="f-contact" type="text" placeholder="اختياري" autocomplete="off">
+      </label>
+    </div>
+
+    <div class="items">
+      <table>
+        <thead>
+          <tr>
+            <th class="c-desc">البند</th>
+            <th class="c-qty">الكمية</th>
+            <th class="c-price">سعر الوحدة</th>
+            <th class="c-total">الإجمالي</th>
+            <th class="c-del no-print"></th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <button class="add-row no-print" id="add-row" type="button">+ بند جديد</button>
+    </div>
+
+    <div class="foot-grid">
+      <div class="notes">
+        <label>ملاحظات وشروط
+          <textarea id="f-notes" rows="4" placeholder="مثال: ٥٠٪ مقدم، والباقي عند التسليم. التسليم خلال ١٠ أيام عمل."></textarea>
+        </label>
+      </div>
+      <div class="totals">
+        <div class="row"><span>المجموع</span><b id="t-sub">0</b></div>
+        <div class="row row--edit"><span>خصم</span><input id="f-disc" type="number" min="0" step="1" value="0" inputmode="decimal"><span class="unit">ج</span></div>
+        <div class="row row--edit"><span>ضريبة</span><input id="f-vat" type="number" min="0" max="100" step="1" value="14" inputmode="decimal"><span class="unit">%</span></div>
+        <div class="row row--grand"><span>الإجمالي</span><b id="t-total">0</b></div>
+        <p class="words" id="t-words">—</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="actions no-print">
+    <button class="btn btn--dark" id="print" type="button">طباعة / حفظ PDF</button>
+    <button class="btn" id="save" type="button">حفظ في المتصفح</button>
+    <button class="btn" id="load" type="button">استرجاع المحفوظ</button>
+    <button class="btn btn--wa" id="wa" type="button">إرسال واتساب</button>
+    <button class="btn btn--ghost" id="reset" type="button">عرض جديد</button>
+  </div>
+  <p class="status no-print" id="status" role="status"></p>
+  <p class="hint no-print">كله بيشتغل على جهازك: مفيش سيرفر ولا حساب. «طباعة / حفظ PDF» بتستخدم طباعة المتصفح — اختار «حفظ كـ PDF» وتطلع ورقة نظيفة من غير الأزرار.</p>
+
+</main>
+
+<footer class="foot no-print">
+  <p>الفكرة: أي بيزنس بيبعت عروض أسعار من شيت إكسل أو من Word — دي نفس الورقة بس بتتحسب لوحدها، وبتتحفظ، وبتتبعت في ثانية.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
